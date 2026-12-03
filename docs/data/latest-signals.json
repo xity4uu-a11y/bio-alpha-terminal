@@ -1,0 +1,1645 @@
+{
+  "generated_at": "2026-12-03T04:08:54.842014+00:00",
+  "count": 58,
+  "signals": [
+    {
+      "source": "sec_edgar_8k",
+      "external_id": "0001178913-26-005458",
+      "entity_name": "Silexion Therapeutics Corp",
+      "ticker": "SLXN",
+      "signal_type": "sec_8k_regulatory",
+      "therapeutic_areas": [
+        "Oncology, IO & Cell Therapy"
+      ],
+      "timestamp": "2026-12-02T00:00:00Z",
+      "title": "[SEC 8-K | SLXN] Silexion Therapeutics Expands Phase 2/3 Trial of SIL204 to Sheba Medical Center, Led by Renowned Pancreatic Cancer Expert Prof.",
+      "summary": "Silexion Therapeutics Expands Phase 2/3 Trial of SIL204 to Sheba Medical Center, Led by Renowned Pancreatic Cancer Expert Prof.",
+      "raw_text": "SEC Accession Number: 0001178913-26-005458\nRegistrant: Silexion Therapeutics Corp (Ticker: SLXN, CIK: 0002022416, SIC: 2836)\nForm: 8-K | Exhibit/Type: EX-99.1 | Items: 7.01, 9.01\nFiling Date: 2026-12-02\nDocument URL: https://www.sec.gov/Archives/edgar/data/2022416/000117891326005458/exhibit_99-1.htm\nExtracted Text:\nEX-99.1 2 exhibit_99-1.htm EXHIBIT 99.1 Exhibit 99.1 Silexion Therapeutics Expands Phase 2/3 Trial of SIL204 to Sheba Medical Center, Led by Renowned Pancreatic Cancer Expert Prof. Talia Golan Ranked among the world\u2019s top 10 hospitals by Newsweek, Sheba becomes the trial\u2019s second Israeli site Prof. Golan, lead author of the Phase 3 POLO trial that supported the FDA approval of the first PARP inhibitor for pancreatic cancer, leads the trial at Sheba Grand Cayman, Cayman Islands and Ramat Gan, Israel, December 2, 2026 -- Silexion Therapeutics Corp. (NASDAQ: SLXN) (\u201cSilexion\u201d or the \u201cCompany\u201d), a clinical-stage biotechnology company pioneering RNA interference (RNAi) therapies for KRAS-driven cancers, today announced the opening of Sheba Medical Center as the second Israeli clinical site in its Phase 2/3 trial of SIL204 in locally advanced pancreatic cancer, continuing the expansion of the trial. Sheba joins Tel Aviv Sourasky Medical Center in Israel and Ulm University Hospital and TUM University Hospital in Germany. The trial at Sheba is led by Prof. Talia Golan, Head of the Pancreatic Cancer Unit, who serves as Principal Investigator at the site. Prof. Golan, a medical oncologist and pancreatic cancer researcher, was the lead author of the Phase 3 POLO trial published in The New England Journal of Medicine, which supported the U.S. Food and Drug Administration\u2019s approval of olaparib in 2019 as maintenance therapy for patients with germline BRCA- mutated metastatic pancreatic cancer. She is also a member of Silexion\u2019s Clinical Advisory Board. Sheba Medical Center was ranked seventh in Newsweek\u2019s World\u2019s Best Hospitals 2026 and is among the most comprehensive healthcare facilities in the Middle East. 1 Silexion\u2019s ongoing trial is a multinational, Phase 2/3 study evaluating SIL204 in combination with standard-of-care chemotherapy versus chemotherapy alone in patients with locally advanced pancreatic cancer (LAPC). The study includes an initial safety run-in cohort of approximately 18 patients, followed by a randomized cohort of approximately 166 patients. Additional Israeli and German clinical sites are expected to join the Phase 2/3 program in the coming months. \u201cBringing Sheba Medical Center and Prof. Golan into our Phase 2/3 trial is a significant step forward for SIL204,\u201d said Ilan Hadar, Chairman and Chief Executive Officer of Silexion Therapeutics. \u201cProf. Golan is one of the leading physician-scientists in pancreatic cancer, and her experience leading a Phase 3 trial that changed clinical practice adds considerable strength to our program. With a second leading Israeli center now active alongside our first two sites in Germany, and additional sites to follow, we are building momentum as we continue advancing the clinical development of SIL204 and progressing toward our planned clinical milestones.\u201d 1 Newsweek, \u201cWorld\u2019s Best Hospitals 2026,\u201d https://rankings.newsweek.com/worlds-best-hospitals-2026. \u201cLocally advanced pancreatic cancer remains one of the greatest unmet needs in oncology, and our patients urgently need treatments that act on the biological drivers of their disease,\u201d said Prof. Talia Golan. \u201cKRAS mutations drive most pancreatic cancers. SIL204\u2019s approach of silencing KRAS directly at the tumor while also reaching the body systemically is a novel strategy, and I am excited to lead this trial at Sheba and offer our patients the opportunity to take part.\u201d About Silexion Therapeutics Silexion Therapeutics is a pioneering clinical-stage, oncology-focused biotechnology company dedicated to the development of innovative treatments for unsatisfactorily treated solid tumor cancers that have the mutated KRAS oncogene, generally considered to be the most common oncogenic gene driver in human cancers. The Company conducted a Phase 2a clinical trial in its first-generation product candidate, which showed a positive trend in comparison to the control of chemotherapy alone, and is now advancing its lead, second-generation, product candidate, SIL204, a small interfering RNA (siRNA), through Phase 2/3 clinical evaluation. Silexion is committed to pushing the boundaries of therapeutic advancements in the field of oncology and further developing its lead product candidate for locally advanced pancreatic cancer. For more information, please visit: https://silexion.com Notice Regarding Forward-Looking Statements This press release contains forward-looking statements within the meaning of the federal securities laws. All sta",
+      "url": "https://www.sec.gov/Archives/edgar/data/2022416/000117891326005458/exhibit_99-1.htm",
+      "signal_score": 98.0,
+      "metadata": {
+        "accession_number": "0001178913-26-005458",
+        "cik": "0002022416",
+        "sics": [
+          "2836"
+        ],
+        "form": "8-K",
+        "file_type": "EX-99.1",
+        "items": [
+          "7.01",
+          "9.01"
+        ],
+        "file_date": "2026-12-02",
+        "filename": "exhibit_99-1.htm"
+      },
+      "content_hash": "38767304b829be8008f3e3abc48dbd862e6c66584c9e8b4780b678fccc08d16f"
+    },
+    {
+      "source": "sec_edgar_8k",
+      "external_id": "0001193125-26-482980",
+      "entity_name": "Vaxcyte, Inc.",
+      "ticker": "PCVX",
+      "signal_type": "sec_8k_regulatory",
+      "therapeutic_areas": [],
+      "timestamp": "2026-12-01T00:00:00Z",
+      "title": "[SEC 8-K | PCVX] Vaxcyte, Inc. Form 8-K (EX-99.2) biotech clinical/regulatory filing",
+      "summary": "Vaxcyte, Inc. Form 8-K (EX-99.2) biotech clinical/regulatory filing",
+      "raw_text": "SEC Accession Number: 0001193125-26-482980\nRegistrant: Vaxcyte, Inc. (Ticker: PCVX, CIK: 0001649094, SIC: 2836)\nForm: 8-K | Exhibit/Type: EX-99.2 | Items: 7.01, 8.01, 9.01\nFiling Date: 2026-12-01\nDocument URL: https://www.sec.gov/Archives/edgar/data/1649094/000119312526482980/d171432dex992.htm\nExtracted Text:\nEX-99.2 3 d171432dex992.htm EX-99.2 EX-99.2 Exhibit 99.2 VAX-31 Phase 2 Infant Study: Topline Results December 1, 2026 Vaxcyte Leadership Team on Today\u2019s Call Strong Track Record in Vaccines and Biopharma GRANT PICKERING, MBA ANDREW GUGGENHIME, MBA JIM WASSIL, MS, MBA LUIS JODAR, PhD Chief Executive Officer, Director President & Chief Financial Officer Executive VP, Chief Operating Officer & Chief Medical Officer & Co-Founder Chief Scientific Officer December 1, 2026 2 Forward-Looking Statements This presentation contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These statements include, but are not limited to, statements related to the potential benefits of Vaxcyte\u2019s carrier-sparing platform and vaccine candidates, including breadth of coverage and the ability to deliver potentially better immune responses and the improvement upon the standard-of-care; the timing, success, and availability of remaining VAX-31 infant Phase 2 study results and related regulatory discussions; the prioritization of the Optimized Dose and potential advancement into an infant Phase 3 program; the ability of Vaxcyte\u2019s cell-free platform to deliver the broadest-spectrum PCVs that provide protection against both currently circulating and historically prevalent strains; expectations with regard to serotype cross-reactivity; the standards for review and licensure of vaccines; implications of the prespecified supplemental vaccination assessment; Vaxcyte\u2019s expectations regarding the potential benefits, spectrum coverage, clinical or regulatory pathways, and immunogenicity of its vaccine candidates and other statements that are not historical fact. The words \u201canticipate,\u201d \u201cbelieve,\u201d \u201ccontinue,\u201d \u201ccould,\u201d \u201cdesigned,\u201d \u201cestimate,\u201d \u201cexpect,\u201d \u201cintend,\u201d \u201cmay,\u201d \u201cplan,\u201d \u201cpotential,\u201d \u201cpredict,\u201d \u201cproject,\u201d \u201cshould,\u201d \u201ctarget,\u201d \u201cwill,\u201d \u201cwould\u201d and similar expressions are intended to identify forward-looking statements, although not all forward-looking statements contain these identifying words. These forward-looking statements are based on Vaxcyte\u2019s current expectations and actual results and timing of events could differ materially from those anticipated in such forward-looking statements as a result of risks and uncertainties, including, without limitation, risks related to Vaxcyte\u2019s product development programs, including development timelines, success and timing of chemistry, manufacturing and controls and related manufacturing activities; potential delays or inability to obtain and maintain required regulatory approvals for its vaccine candidates; the risks and uncertainties inherent with preclinical and clinical development processes; the success, cost and timing of all development activities and clinical trials; and sufficiency of cash and other funding to support Vaxcyte\u2019s development programs and other operating expenses. These and other risks are described more fully in Vaxcyte\u2019s filings with the Securities and Exchange Commission (SEC), including its Quarterly Report on Form 10-Q filed with the SEC on November 4, 2026 or in other documents Vaxcyte subsequently files with or furnishes to the SEC. Vaxcyte undertakes no duty or obligation to update any forward-looking statements contained in this presentation as a result of new information, future events or changes in its expectations. December 1, 2026 3 Agenda INTRODUCTION AND RESULTS OVERVIEW VAX-31 Infant Phase 2 Dosing-Finding Study Overview VAX-24 learnings supported adding Optimized Dose Positive Topline VAX-31 Infant Phase 2 PD3 Results VAX-31 INFANT PHASE 2 STUDY AND TOPLINE RESULTS Trial Design, Disposition and Demographics Topline Safety and Tolerability Topline PD3 IgG Immunogenicity VAX-31 SUMMARY & NEXT STEPS December 1, 2026 4 Introduction and Results Overview December 1, 2026 5 VAX-31 Designed to Deliver Broadest Disease and Serotype Coverage in Infants 1,2 VAX-31\u2019s 11 Unique Serotypes Beyond PCV20 Account for ~27% of IPD and ~35% of AOM in U.S. Children VAX-31 is Designed to Expand IPD & AOM VAX-31 and PCV20 Serotypes Protection in Children 9N 16F 7C 23A IPD\u00b9 Pneumococcal AOM\u00b2 31 35B (Children <5 years) (Children \u22645 years) 17F 3 15A 20C 96% 100% 100% 91% 23B 2 3 8 6A/C 80% 80% 64% 19A 1 61% 60% 60% 11A 4 10A 7F 40% 40% 33F 12F 20% 20% 22F 18C 3 15B/C 5 3 6B 0% 0% 19F 9V PCV20 VAX-31 PCV20 VAX-31 23F 14 VAX-31 PCV20 IPD = invasive pneumococcal disease; AOM = acute otitis media; ST = serotype. (1) CDC Active Bacterial Core sur",
+      "url": "https://www.sec.gov/Archives/edgar/data/1649094/000119312526482980/d171432dex992.htm",
+      "signal_score": 98.0,
+      "metadata": {
+        "accession_number": "0001193125-26-482980",
+        "cik": "0001649094",
+        "sics": [
+          "2836"
+        ],
+        "form": "8-K",
+        "file_type": "EX-99.2",
+        "items": [
+          "7.01",
+          "8.01",
+          "9.01"
+        ],
+        "file_date": "2026-12-01",
+        "filename": "d171432dex992.htm"
+      },
+      "content_hash": "1b04e88fdc367fea9500fdbce19bf99edccae1efceb51bf304e073d63ca60b16"
+    },
+    {
+      "source": "sec_edgar_8k",
+      "external_id": "0001193125-26-482919",
+      "entity_name": "Rapport Therapeutics, Inc.",
+      "ticker": "RAPP",
+      "signal_type": "sec_8k_regulatory",
+      "therapeutic_areas": [],
+      "timestamp": "2026-12-01T00:00:00Z",
+      "title": "[SEC 8-K | RAPP] Rapport Therapeutics, Inc. Form 8-K (EX-99.2) biotech clinical/regulatory filing",
+      "summary": "Rapport Therapeutics, Inc. Form 8-K (EX-99.2) biotech clinical/regulatory filing",
+      "raw_text": "SEC Accession Number: 0001193125-26-482919\nRegistrant: Rapport Therapeutics, Inc. (Ticker: RAPP, CIK: 0002012593, SIC: 2834)\nForm: 8-K | Exhibit/Type: EX-99.2 | Items: 7.01, 8.01, 9.01\nFiling Date: 2026-12-01\nDocument URL: https://www.sec.gov/Archives/edgar/data/2012593/000119312526482919/d16445dex992.htm\nExtracted Text:\nEX-99.2 3 d16445dex992.htm EX-99.2 EX-99.2 Exhibit 99.2 Long-Term Open-Label Safety Trial in Focal Onset Seizures Initial data from FOS-901 December 1, 2026 Disclaimer This presentation contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934, each as amended. The words anticipate, believe, continue, could, estimate, expect, intend, may, plan, potential, predict, project, should, target, will, would and similar expressions are intended to identify forward-looking statements, although not all forward-looking statements contain these identifying words. These forward-looking statements include, but are not limited to, express or implied statements regarding: the clinical development of RAP-219 for the treatment of focal onset seizures (FOS), primary generalized tonic-clonic seizures (PGTCS), bipolar mania and peripheral neuropathic pain, including the initiation, timing, progress and results of the ongoing, planned and future clinical trials; expectations for the efficacy, tolerability, and commercial potential of RAP-219; the potential multi-billion dollar market opportunity for RAP-219 in FOS, PGTCS, and bipolar mania, if approved; expectations for the development of a long-acting injectable formulation of RAP-219; the potential of the Company\u2019s RAP technology platform; the achievement of any milestones in connection with the Tenacia collaboration; and expectations for the Company\u2019s uses of capital, including its cash runway expectations through the end of 2029. Forward-looking statements are based on management's current expectations and are subject to risks and uncertainties that could negatively affect the Company\u2019s business, operating results, financial condition and stock value. Factors that could cause actual results to differ materially from those currently anticipated include: risks relating to the Company's research and development activities; risks relating to the Company's ability to execute on its strategy, including obtaining the requisite regulatory approvals on the expected timelines, if at all; uncertainties relating to preclinical and clinical development activities; risks relating to the Company's dependence on third parties to conduct clinical trials, manufacture its product candidates and develop, commercialize its product candidates, if approved, and more; risks relating to the Company's ability to attract, integrate and retain key personnel; risks relating to the Company\u2019s business operations; risks relating to the Company's financial condition and need for substantial additional funds in order to complete development activities and commercialize a product candidate, if approved; risks relating to regulatory developments and approval processes of the U.S. Food and Drug Administration and comparable foreign regulatory authorities; risks relating to establishing, defending and maintaining the Company's intellectual property protections; and risks related to the competitive landscape for the Company's product candidates; as well as other risks described in Risk Factors in the Company's Annual Report on Form 10-K and most recent Quarterly Report on Form 10-Q, as well as discussions of potential risks, uncertainties, and other important factors in the Company's subsequent fillings with the Securities and Exchange Commission. Any forward- looking statements represent the Company's views only as of today and should not be relied upon as representing its views as of any subsequent date. The Company expressly disclaims any obligation or undertaking to release publicly any updates or revisions to any forward-looking statements contained herein to reflect any change in its expectations or any changes in events, conditions or circumstances on which any such statement is based, except as required by law, and claims the protection of the safe harbor for forward-looking statements contained in the Private Securities Litigation Reform Act of 1995. 2 Welcome and RAP-219 Overview Abe Ceesay Chief Executive Officer, Rapport Agenda Welcome, RAP-219 Overview 01 Abe Ceesay, Chief Executive Officer Initial Long-Term Open-Label Safety Data in FOS 02 Jeffrey Sevigny, MD, Chief Medical Officer Closing Remarks 03 Abe Ceesay, Chief Executive Officer Q&A 04 4 Initial long-term trial data: generally well tolerated, with clinical seizure reductions beginning at low dose and increasing over time Generally Well Tolerated Robust and ",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012593/000119312526482919/d16445dex992.htm",
+      "signal_score": 98.0,
+      "metadata": {
+        "accession_number": "0001193125-26-482919",
+        "cik": "0002012593",
+        "sics": [
+          "2834"
+        ],
+        "form": "8-K",
+        "file_type": "EX-99.2",
+        "items": [
+          "7.01",
+          "8.01",
+          "9.01"
+        ],
+        "file_date": "2026-12-01",
+        "filename": "d16445dex992.htm"
+      },
+      "content_hash": "0ba9b64873cbd1848906e77e37c45f929315670f749e01d8edf5fed979b71c79"
+    },
+    {
+      "source": "sec_edgar_8k",
+      "external_id": "0001193125-26-480842",
+      "entity_name": "Phathom Pharmaceuticals, Inc.",
+      "ticker": "PHAT",
+      "signal_type": "sec_8k_regulatory",
+      "therapeutic_areas": [
+        "Gastroenterology & Specialty"
+      ],
+      "timestamp": "2026-11-30T00:00:00Z",
+      "title": "[SEC 8-K | PHAT] Patients treated with VOQUEZNA in the trial experienced statistically significant histologic and clinical symptom improvements across multiple measures.",
+      "summary": "Patients treated with VOQUEZNA in the trial experienced statistically significant histologic and clinical symptom improvements across multiple measures.",
+      "raw_text": "SEC Accession Number: 0001193125-26-480842\nRegistrant: Phathom Pharmaceuticals, Inc. (Ticker: PHAT, CIK: 0001783183, SIC: 2834)\nForm: 8-K | Exhibit/Type: 8-K | Items: 8.01\nFiling Date: 2026-11-30\nDocument URL: https://www.sec.gov/Archives/edgar/data/1783183/000119312526480842/d195830d8k.htm\nExtracted Text:\n8-K false 0001783183 0001783183 2026-11-30 2026-11-30 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of report (Date of earliest event reported): November 30, 2026 PHATHOM PHARMACEUTICALS, INC. (Exact name of registrant as specified in its charter) Delaware 001-39094 82-4151574 (State or other jurisdiction of incorporation or organization) (Commission File Number) (I.R.S. Employer Identification No.) 100 Campus Drive , Suite 102 Florham Park , New Jersey 07932 (Address of principal executive offices) (Zip Code) (877) 742-8466 (Registrant\u2019s telephone number, including area code) N/A (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) \u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share PHAT The Nasdaq Global Select Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter). Emerging growth company \u2610 If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 8.01 Other Events On November 30, 2026, Phathom Pharmaceuticals, Inc. (\u201cPhathom\u201d or the \u201cCompany\u201d) announced that VOQUEZNA (vonoprazan) tablets met the primary and key secondary endpoints in the 12-week, placebo-controlled portion of pHalcon-EoE-201, a Phase 2, randomized, double-blind trial in 95 adults with eosinophilic esophagitis (\u201cEoE\u201d). VOQUEZNA is a once-daily oral potassium-competitive acid blocker approved in the U.S. for adults with Erosive Gastroesophageal Reflux Disease (\u201cErosive GERD\u201d) and heartburn associated with Non-Erosive GERD, and is an investigational treatment for EoE. Patients treated with VOQUEZNA in the trial experienced statistically significant histologic and clinical symptom improvements across multiple measures. pHalcon-EoE-201 is the first large, placebo-controlled clinical trial of an acid suppression therapy in EoE. Currently, FDA-approved treatments for EoE are limited to a weekly injectable biologic and an oral corticosteroid suspension taken twice daily for up to 12 weeks of treatment. Although proton pump inhibitors are commonly used as first-line treatment, no acid suppression therapy is currently FDA-approved for EoE. In the 12-week, placebo-controlled portion of the trial, 37.5% of patients treated with VOQUEZNA 20 mg once daily achieved histologic response, defined as a peak esophageal intraepithelial eosinophil count less than 15 eosinophils per high-power field (\u201ceos/hpf\u201d), at Week 12, compared with 6.8% of patients receiving placebo (p=0.0005), meeting the primary endpoint. In an exploratory analysis, 27.0% of patients treated with VOQUEZNA reached a peak eosinophil count of less than or equal to 6 eos/hpf, compared with 2.1% of patients receiving placebo (p=0.0008). On the secondary endpoint of change from baseline in peak eosinophil count, VOQUEZNA produced a mean reduction of 63.1 eos/hpf at Week 12, compared with 8.5 eos/hpf for placebo (p=0.0028). VOQUEZNA also met the key secondary endpoint of change from baseline in days with dysphagia (difficulty swallowing). At baseline, patients in pHalcon-EoE-201 had dysphagia on an average of 11 of the 14 days prior to randomization. Patients treated with VOQUEZNA had an approximately 60% reduction from baseline in days with dysphagia during the 14 days prior to Week 12, with a mean reduction of 6.4 days compared with a reduction of 1.8 days for placebo (p<0.0001). Statistically significant sep",
+      "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526480842/d195830d8k.htm",
+      "signal_score": 98.0,
+      "metadata": {
+        "accession_number": "0001193125-26-480842",
+        "cik": "0001783183",
+        "sics": [
+          "2834"
+        ],
+        "form": "8-K",
+        "file_type": "8-K",
+        "items": [
+          "8.01"
+        ],
+        "file_date": "2026-11-30",
+        "filename": "d195830d8k.htm"
+      },
+      "content_hash": "24a697896e810969d0b17fba32fa656c1bf88b3be5a2796f33fd7fc737444d4a"
+    },
+    {
+      "source": "sec_edgar_8k",
+      "external_id": "0001816590-26-000085",
+      "entity_name": "COMPASS Pathways plc",
+      "ticker": "CMPS",
+      "signal_type": "sec_8k_regulatory",
+      "therapeutic_areas": [
+        "CNS, Psychiatry & Epilepsy"
+      ],
+      "timestamp": "2026-11-30T00:00:00Z",
+      "title": "[SEC 8-K | CMPS] commercial launch of COMP360 psilocybin for treatment-resistant depression (TRD) in the first half of 2027, subject to FDA approval.",
+      "summary": "commercial launch of COMP360 psilocybin for treatment-resistant depression (TRD) in the first half of 2027, subject to FDA approval.",
+      "raw_text": "SEC Accession Number: 0001816590-26-000085\nRegistrant: COMPASS Pathways plc (Ticker: CMPS, CIK: 0001816590, SIC: 2834)\nForm: 8-K | Exhibit/Type: EX-99.1 | Items: 5.02, 7.01, 9.01\nFiling Date: 2026-11-30\nDocument URL: https://www.sec.gov/Archives/edgar/data/1816590/000181659026000085/exhibit991pressreleasedate.htm\nExtracted Text:\nEX-99.1 3 exhibit991pressreleasedate.htm EX-99.1 Document Exhibit 99.1 Compass Pathways Appoints Eric Trachtenberg as Chief Legal & Compliance Officer LONDON & JERSEY CITY, N.J.--(BUSINESS WIRE)--Compass Pathways plc (Nasdaq: CMPS), a biotechnology company dedicated to unlocking urgently needed new treatment options in mental health care, today announced the appointment of Eric Trachtenberg as Chief Legal & Compliance Officer, effective November 30, 2026. This appointment strengthens the Company\u2019s preparation for a U.S. commercial launch of COMP360 psilocybin for treatment-resistant depression (TRD) in the first half of 2027, subject to FDA approval. In this role, Mr. Trachtenberg will serve as a member of Compass\u2019 Executive Team, overseeing the company\u2019s legal and compliance functions. \u201cWe are thrilled to welcome Eric, whose appointment comes at a pivotal stage in Compass\u2019 evolution, to guide our team through the legal and regulatory responsibilities associated with becoming a commercial-stage company,\u201d said Kabir Nath, Chief Executive Officer at Compass Pathways. \u201cAs a seasoned legal and compliance leader who has guided companies through multiple product launches, complex financings and strategic transactions, Eric understands what it takes to scale these functions with rigor, integrity and discipline ahead of launch. His practical judgment and pragmatic approach to complex work will be essential to building the right legal and compliance framework, positioning us to deliver long-term value for patients.\u201d Eric Trachtenberg has over 25 years of experience, including a number of senior leadership roles at both public and private companies. Most recently, he served as Chief Legal Officer and Chief Compliance Officer at Alkeus Pharmaceuticals, a privately held ophthalmology company that was acquired by Tarsus Pharmaceuticals. Before Alkeus, he held the same positions at Kala Bio, where he oversaw legal and compliance as the company moved from an R&D-focused organization to a commercial-stage company, including two product launches. Earlier in his career, he held senior legal roles at Aralez Pharmaceuticals, Auxilium Pharmaceuticals, Enobia Pharma, Sunovion Pharmaceuticals and Kos Pharmaceuticals. Mr. Trachtenberg earned his J.D. and M.B.A. from Temple University and his B.S.M. in Finance from Tulane University. \u201cI\u2019m honored to join Compass at such an important moment in the company\u2019s trajectory,\u201d said Eric Trachtenberg, Chief Legal & Compliance Officer at Compass Pathways. \u201cI have seen firsthand what it takes to bring a truly innovative, first product to market, and the responsibility is even greater for a company that is working to bring the first classic psychedelic treatment to psychiatry. My focus is on supporting the talented team at Compass so that we continue to do things the right way, with integrity, and remain well-positioned to make meaningful change in the lives of patients who urgently need new treatment options.\u201d About Compass Pathways We believe mental health patients deserve the possibility of a better future. Compass Pathways plc (Nasdaq: CMPS) is a biotechnology company dedicated to unlocking urgently needed new treatment options in mental health care. Our initial focus is developing COMP360 psilocybin, a proprietary, investigational, synthetic psilocybin treatment under evaluation for treatment-resistant depression (TRD) and post-traumatic stress disorder (PTSD). COMP360 is a potentially first-in-class treatment and has Breakthrough Therapy designation from the U.S. Food and Drug Administration (FDA), as well as Innovative Licensing and Access Pathway (ILAP) designation in the UK for TRD. We are leading the world\u2019s largest classic psychedelic clinical program in TRD, and building upon that robust foundation, we are executing a late-stage trial evaluating COMP360 for PTSD, another condition with high unmet need. Our goal is to advance treatments that move the field of psychiatry towards treatment options that offer rapid onset and sustained durability with infrequent dosing. Compass is headquartered in London, UK, with a U.S. office in Jersey City, New Jersey. We are driven by our purpose of unlocking pathways to be \u2013 opening futures filled with possibility. Together, we are on an ambitious journey toward enabling people living with mental health conditions to find clarity through self-discovery, because every journey needs a Compass. Forward-looking statements This press release contains forward-look",
+      "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000085/exhibit991pressreleasedate.htm",
+      "signal_score": 98.0,
+      "metadata": {
+        "accession_number": "0001816590-26-000085",
+        "cik": "0001816590",
+        "sics": [
+          "2834"
+        ],
+        "form": "8-K",
+        "file_type": "EX-99.1",
+        "items": [
+          "5.02",
+          "7.01",
+          "9.01"
+        ],
+        "file_date": "2026-11-30",
+        "filename": "exhibit991pressreleasedate.htm"
+      },
+      "content_hash": "4394f3c74e12a41323c1530a759a32d475a791fa228dbafc5dd1ce5fac86367b"
+    },
+    {
+      "source": "sec_edgar_8k",
+      "external_id": "0001437749-26-038453",
+      "entity_name": "Moleculin Biotech, Inc.",
+      "ticker": "MBRX",
+      "signal_type": "sec_8k_regulatory",
+      "therapeutic_areas": [
+        "Oncology, IO & Cell Therapy"
+      ],
+      "timestamp": "2026-11-30T00:00:00Z",
+      "title": "[SEC 8-K | MBRX] is a Phase 3 clinical stage pharmaceutical company advancing a pipeline of therapeutic candidates addressing hard-to-treat tumors and viruses.",
+      "summary": "is a Phase 3 clinical stage pharmaceutical company advancing a pipeline of therapeutic candidates addressing hard-to-treat tumors and viruses.",
+      "raw_text": "SEC Accession Number: 0001437749-26-038453\nRegistrant: Moleculin Biotech, Inc. (Ticker: MBRX, CIK: 0001659617, SIC: 2834)\nForm: 8-K | Exhibit/Type: EX-99.1 | Items: 7.01, 9.01\nFiling Date: 2026-11-30\nDocument URL: https://www.sec.gov/Archives/edgar/data/1659617/000143774926038453/ex_1051576.htm\nExtracted Text:\nEX-99.1 2 ex_1051576.htm EXHIBIT 99.1 ex_1051576.htm Exhibit 99.1 Moleculin to Host Analyst and Investor Day Featuring Prominent AML Physicians and Updates on Annamycin Clinical Development in New York City Event to focus on the AML opportunity, clinical data and progress of Moleculin's global Phase 2/3 MIRACLE trial evaluating Annamycin In-person event on December 4, 2026 from 2:00 pm \u2013 4:00 pm ET; Advance registration required for all in-person attendees; RSVP by December 1 to mbrx_events@jtcir.com Those participating remotely may register for the live webcast here or by dialing 877-407-0832 HOUSTON, November 30, 2026 /GlobeNewswire/ -- Moleculin Biotech, Inc. (Nasdaq: MBRX) (\u201cMoleculin\u201d or the \u201cCompany\u201d) today announced it will host an Analyst and Investor Day in New York City on Friday, December 4, 2026, bringing together prominent physicians specializing in acute myeloid leukemia (AML) to discuss the treatment landscape, the opportunity for innovation and Moleculin's clinical development program for Annamycin. \u201cWe believe this is an important opportunity to bring together the investment community and leading physicians in AML to discuss the treatment landscape, the clinical data generated to date and the potential of Annamycin,\u201d commented Walter Klemp, Chairman and Chief Executive Officer of Moleculin. \u201cWe look forward to an engaging discussion around the opportunity in AML and the progress we are making with our clinical program.\u201d The event will feature participation from the following prominent physicians: \u25cf Michael Andreeff, MD, PhD \u2013 Professor of Medicine, Leukemia, The University of Texas MD Anderson Cancer Center \u25cf Mohamad Ali Cherry, MD \u2013 Medical Director of Hematology at Atlantic Health \u25cf Jorge E. Cortes, MD \u2013 Chief of Hematology, University of Alabama at Birmingham \u25cf Gail J. Roboz, MD \u2013 Professor of Medicine and Director of Clinical and Translational Leukemia Program at Weill Medical College of Cornell University and NewYork-Presbyterian Hospital Analyst and Investor Day Agenda - Friday, December 4, 2026 | 2:00 \u2013 4:00 PM ET The program will feature the following presentations and discussions: \u25cf Opening Remarks \u25cf The Relapsed/Refractory AML Treatment Landscape and Unmet Medical Need \u25cf Annamycin: Differentiated Profile and MIRACLE Trial Design \u25cf MIRACLE Trial: Review of Blinded Data from the 90-Patient Part A Population \u25cf Physician Panel Discussion: Clinical Perspectives and Benchmarks for Success \u25cf Market Opportunity, Anticipated Milestones and Development Path Forward \u25cf Analyst and Investor Q&A and Closing Remarks Registration and Webcast Information Moleculin's Analyst and Investor Day will be held in person in New York City and will also be accessible via live webcast. The event is intended for qualified investors, analysts, and other members of the financial community. Advance registration is required for all in-person attendees. In-person attendance is subject to confirmation, and space may be limited. \u25cf Date: Friday, December 4, 2026 \u25cf Time: 2:00 \u2013 4:00 PM ET \u25cf In-Person Location: ArentFox Schiff LLP, 1301 Avenue of the Americas, 42nd Floor, New York, NY 10019 \u25cf Live Webcast: Available here or by dialing 877-407-0832 \u25cf In-Person RSVP Deadline: December 1, 2026 Qualified investors and other interested members of the financial community who wish to attend in person must RSVP by December 1, 2026, by contacting mbrx_events@jtcir.com . In-person attendance is subject to written confirmation. Those participating remotely may register for the live webcast here or by dialing 877-407-0832. About Moleculin Biotech, Inc. Moleculin Biotech, Inc. is a Phase 3 clinical stage pharmaceutical company advancing a pipeline of therapeutic candidates addressing hard-to-treat tumors and viruses. The Company\u2019s lead program, Annamycin (also known as naxtarubicin), has shown to be an efficacious and well tolerated anthracycline designed to avoid multidrug resistance mechanisms and to lack the cardiotoxicity common with currently prescribed anthracyclines. Annamycin is currently in development for the treatment of relapsed or refractory acute myeloid leukemia (AML) and soft tissue sarcoma (STS) lung metastases. The Company is conducting the MIRACLE (Moleculin R/R AML AnnAraC Clinical Evaluation) Trial (MB-108), a pivotal, adaptive design, multi-center, randomized, double-blind, placebo-controlled Phase 2/3 trial evaluating Annamycin in combination with cytarabine (also referred to as \u201cAra-C\u201d), together referred to as AnnAra",
+      "url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926038453/ex_1051576.htm",
+      "signal_score": 98.0,
+      "metadata": {
+        "accession_number": "0001437749-26-038453",
+        "cik": "0001659617",
+        "sics": [
+          "2834"
+        ],
+        "form": "8-K",
+        "file_type": "EX-99.1",
+        "items": [
+          "7.01",
+          "9.01"
+        ],
+        "file_date": "2026-11-30",
+        "filename": "ex_1051576.htm"
+      },
+      "content_hash": "71752dbea14bf335e78e99e0f200893332fccc2fa14fe8b69b013ed51627bb8d"
+    },
+    {
+      "source": "clinical_trials",
+      "external_id": "NCT04133909",
+      "entity_name": "GlaxoSmithKline",
+      "ticker": "GSK",
+      "signal_type": "trial_results_posted",
+      "therapeutic_areas": [
+        "Respiratory, COPD & Immunology"
+      ],
+      "timestamp": "2026-12-02T00:00:00Z",
+      "title": "[PHASE3 | COMPLETED] GlaxoSmithKline: Mepolizumab as Add-on Treatment IN Participants With COPD Characterized by Frequent Exacerbations and Eosinophil Level",
+      "summary": "GlaxoSmithKline (PHASE3) status: COMPLETED | indication: Pulmonary Disease, Chronic Obstructive | primary completion: 2024-08-08",
+      "raw_text": "NCT ID: NCT04133909\nSponsor: GlaxoSmithKline\nCollaborators: PPD Development, LP\nPhase: PHASE3\nOverall Status: COMPLETED\nHas Posted Results: True\nEnrollment: 806\nPrimary Completion Date: 2024-08-08\nConditions: Pulmonary Disease, Chronic Obstructive\nInterventions: Mepolizumab (BIOLOGICAL), Placebo (DRUG)\nPrimary Outcomes: Annualized Rate of Moderate or Severe Exacerbations\nBrief Summary: This is a multi-center, randomized, placebo-controlled, double-blind, parallel group study designed to confirm the benefits of mepolizumab treatment on moderate or severe exacerbations in chronic obstructive pulmonary disease (COPD) participants given as an add on to their optimized maintenance COPD therapy. The maximum duration of participant participation is approximately 109 weeks, consisting of 2 screening visits (up to 3 weeks), a run-in period (up to 2 weeks), and an intervention period of at least 52 weeks and up to 104 weeks. 800 participants will be randomized in a 1:1 ratio to receive mepolizumab 100 milligrams (mg) or placebo every 4 weeks for at least 13 doses (52 weeks treatment period) up to a maximum of 26 doses (104 weeks treatment period). The number of randomized participants may increase up to approximately 1400.",
+      "url": "https://clinicaltrials.gov/study/NCT04133909",
+      "signal_score": 96.0,
+      "metadata": {
+        "nct_id": "NCT04133909",
+        "phases": [
+          "PHASE3"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": "",
+        "has_results": true,
+        "enrollment": 806,
+        "conditions": [
+          "Pulmonary Disease, Chronic Obstructive"
+        ],
+        "interventions": [
+          "Mepolizumab (BIOLOGICAL)",
+          "Placebo (DRUG)"
+        ],
+        "collaborators": [
+          "PPD Development, LP"
+        ],
+        "primary_completion_date": "2024-08-08",
+        "last_update_post_date": "2026-12-02"
+      },
+      "content_hash": "00cb839ff3c715aba7ab5028ca67aa46c996feb0d90624134ce4d692a5045123"
+    },
+    {
+      "source": "clinical_trials",
+      "external_id": "NCT04429503",
+      "entity_name": "Regeneron Pharmaceuticals",
+      "ticker": "REGN",
+      "signal_type": "trial_results_posted",
+      "therapeutic_areas": [
+        "Obesity, GLP-1 & Metabolic"
+      ],
+      "timestamp": "2026-12-02T00:00:00Z",
+      "title": "[PHASE2/PHASE3 | COMPLETED] Regeneron Pharmaceuticals: Study of a High-Dose Aflibercept in Participants With Diabetic Eye Disease",
+      "summary": "Regeneron Pharmaceuticals (PHASE2/PHASE3) status: COMPLETED | indication: Diabetic Macular Edema, Type 1 Diabetes Mellitus, Type 2 Diabetes Mellitus | primary completion: 2022-05-30",
+      "raw_text": "NCT ID: NCT04429503\nSponsor: Regeneron Pharmaceuticals\nCollaborators: Bayer\nPhase: PHASE2/PHASE3\nOverall Status: COMPLETED\nHas Posted Results: True\nEnrollment: 660\nPrimary Completion Date: 2022-05-30\nConditions: Diabetic Macular Edema, Type 1 Diabetes Mellitus, Type 2 Diabetes Mellitus\nInterventions: aflibercept (DRUG), High-dose aflibercept (DRUG)\nPrimary Outcomes: Change From Baseline in Best Corrected Visual Acuity (BCVA) (Early Treatment Diabetic Retinopathy Study [ETDRS] Letter Score) in the Study Eye at Week 48\nBrief Summary: The primary objective of the study is to determine if treatment with high-dose aflibercept (HD) at intervals of 12 or 16 weeks provides non-inferior best corrected visual acuity (BCVA) compared to aflibercept dosed every 8 weeks.\n\nThe secondary objectives of the study are as follows:\n\n* To determine the effect of HD vs. aflibercept on anatomic and other visual measures of response\n* To evaluate the safety, immunogenicity, and pharmacokinetics (PK) of aflibercept",
+      "url": "https://clinicaltrials.gov/study/NCT04429503",
+      "signal_score": 96.0,
+      "metadata": {
+        "nct_id": "NCT04429503",
+        "phases": [
+          "PHASE2",
+          "PHASE3"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": "",
+        "has_results": true,
+        "enrollment": 660,
+        "conditions": [
+          "Diabetic Macular Edema",
+          "Type 1 Diabetes Mellitus",
+          "Type 2 Diabetes Mellitus"
+        ],
+        "interventions": [
+          "aflibercept (DRUG)",
+          "High-dose aflibercept (DRUG)"
+        ],
+        "collaborators": [
+          "Bayer"
+        ],
+        "primary_completion_date": "2022-05-30",
+        "last_update_post_date": "2026-12-02"
+      },
+      "content_hash": "8b5cbeac2cd44b03ee5cf3b7fbb03b4db8217c9b1f41cd43c20b88aa8592fb91"
+    },
+    {
+      "source": "clinical_trials",
+      "external_id": "NCT05729373",
+      "entity_name": "Otsuka Pharmaceutical Development & Commercialization, Inc.",
+      "ticker": null,
+      "signal_type": "trial_results_posted",
+      "therapeutic_areas": [
+        "Generalized Anxiety Disorder"
+      ],
+      "timestamp": "2026-12-02T00:00:00Z",
+      "title": "[PHASE2/PHASE3 | COMPLETED] Otsuka Pharmaceutical Development & Commercialization, Inc.: A Clinical Study That Will Measure How Well SEP-363856 Works and How Safe it is in Adults With Generalized Anxiety Disorder",
+      "summary": "Otsuka Pharmaceutical Development & Commercialization, Inc. (PHASE2/PHASE3) status: COMPLETED | indication: Generalized Anxiety Disorder | primary completion: 2025-09-26",
+      "raw_text": "NCT ID: NCT05729373\nSponsor: Otsuka Pharmaceutical Development & Commercialization, Inc.\nCollaborators: None\nPhase: PHASE2/PHASE3\nOverall Status: COMPLETED\nHas Posted Results: True\nEnrollment: 488\nPrimary Completion Date: 2025-09-26\nConditions: Generalized Anxiety Disorder\nInterventions: SEP-363856 (DRUG), Placebo (DRUG)\nPrimary Outcomes: Change From Baseline in Hamilton Anxiety Rating Scale (HAM-A) Total Score at Week 8 in the Primary Cohort\nBrief Summary: A clinical study that will measure how well SEP-363856 works and how safe it is in adults with Generalized Anxiety Disorder. This study will be accepting both male and female subjects between the ages of 18 years and 65 years old. The study will be held in Approximately 50 global study centers and approximately 15 additional centers for a separate Japan population. Participation in the study can be up to approximately 12 weeks.",
+      "url": "https://clinicaltrials.gov/study/NCT05729373",
+      "signal_score": 96.0,
+      "metadata": {
+        "nct_id": "NCT05729373",
+        "phases": [
+          "PHASE2",
+          "PHASE3"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": "",
+        "has_results": true,
+        "enrollment": 488,
+        "conditions": [
+          "Generalized Anxiety Disorder"
+        ],
+        "interventions": [
+          "SEP-363856 (DRUG)",
+          "Placebo (DRUG)"
+        ],
+        "collaborators": [],
+        "primary_completion_date": "2025-09-26",
+        "last_update_post_date": "2026-12-02"
+      },
+      "content_hash": "b6c6cd924763f24f2efe42d97fc509de452f2aca0d5bd079504e47004146f581"
+    },
+    {
+      "source": "clinical_trials",
+      "external_id": "NCT05514535",
+      "entity_name": "Novo Nordisk A/S",
+      "ticker": "NVO",
+      "signal_type": "trial_results_posted",
+      "therapeutic_areas": [
+        "Obesity, GLP-1 & Metabolic"
+      ],
+      "timestamp": "2026-12-02T00:00:00Z",
+      "title": "[PHASE3 | COMPLETED] Novo Nordisk A/S: A Research Study to Look Into How Semaglutide, Together With a Lower Dose of Insulin Glargine, Compares to a Higher Dose of Insulin Glargine Alone in People With Type 2 Diabetes (SUSTAIN OPTIMIZE)",
+      "summary": "Novo Nordisk A/S (PHASE3) status: COMPLETED | indication: Diabetes Mellitus, Type 2, Obesity | primary completion: 2025-03-05",
+      "raw_text": "NCT ID: NCT05514535\nSponsor: Novo Nordisk A/S\nCollaborators: None\nPhase: PHASE3\nOverall Status: COMPLETED\nHas Posted Results: True\nEnrollment: 573\nPrimary Completion Date: 2025-03-05\nConditions: Diabetes Mellitus, Type 2, Obesity\nInterventions: Semaglutide (DRUG), Insuline glargine U100 (reduced) (DRUG), Insuline glargine U100 (titrated) (DRUG)\nPrimary Outcomes: Change in Glycated Haemoglobin (HbA1c) [Noninferiority]\nBrief Summary: This study compares semaglutide, together with a lower dose of insulin glargine, to a higher dose of insulin glargine in participants with type 2 diabetes. The study looks at how well the study medicines control blood glucose levels. Participants will either get semaglutide together with a lower dose of insulin glargine or a higher dose of insulin glargine. The study will last for about 47 weeks (approximately 11 months). Participants will have 9 clinic visits, 15 phone/video calls and 1 home visit. Participants will be asked to wear a sensor that measures their blood sugar all the time in 2 periods of 10 days during the study.",
+      "url": "https://clinicaltrials.gov/study/NCT05514535",
+      "signal_score": 96.0,
+      "metadata": {
+        "nct_id": "NCT05514535",
+        "phases": [
+          "PHASE3"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": "",
+        "has_results": true,
+        "enrollment": 573,
+        "conditions": [
+          "Diabetes Mellitus, Type 2",
+          "Obesity"
+        ],
+        "interventions": [
+          "Semaglutide (DRUG)",
+          "Insuline glargine U100 (reduced) (DRUG)",
+          "Insuline glargine U100 (titrated) (DRUG)"
+        ],
+        "collaborators": [],
+        "primary_completion_date": "2025-03-05",
+        "last_update_post_date": "2026-12-02"
+      },
+      "content_hash": "399471c2caf852fb0590a1e0f393fefac47bea07b2aac392b347337adae2d39a"
+    },
+    {
+      "source": "federal_register_fda",
+      "external_id": "2026-24166",
+      "entity_name": "Global Blood Therapeutics",
+      "ticker": "PFE",
+      "signal_type": "fda_docket",
+      "therapeutic_areas": [
+        "Rare Genetic, Sickle Cell & Gene Editing"
+      ],
+      "timestamp": "2026-11-30T00:00:00Z",
+      "title": "[FDA Notice | 2026-24166] Global Blood Therapeutics; Withdrawal of Approval of New Drug Application for OXBRYTA (Voxelotor) Tablets, 300 Milligrams and 500 Milligrams and OXBRYTA (Voxelotor) Tablet, for Suspension, 300 Milligrams",
+      "summary": "The Food and Drug Administration (FDA or Agency) is withdrawing approval of new drug applications (NDA) for OXBRYTA (voxelotor) tablet, 300 milligrams (mg) and 500 mg and OXBRYTA (voxelotor) tablet, for suspension, 300 mg, held by Global Blood Therapeutics, Inc., a wholly owned s",
+      "raw_text": "Federal Register Document Number: 2026-24166\nType: Notice\nPublication Date: 2026-11-30\nFDA Docket IDs: None\nTitle: Global Blood Therapeutics; Withdrawal of Approval of New Drug Application for OXBRYTA (Voxelotor) Tablets, 300 Milligrams and 500 Milligrams and OXBRYTA (Voxelotor) Tablet, for Suspension, 300 Milligrams\nAbstract: The Food and Drug Administration (FDA or Agency) is withdrawing approval of new drug applications (NDA) for OXBRYTA (voxelotor) tablet, 300 milligrams (mg) and 500 mg and OXBRYTA (voxelotor) tablet, for suspension, 300 mg, held by Global Blood Therapeutics, Inc., a wholly owned subsidiary of Pfizer Inc. (Global Blood Therapeutics), 500 Arcola Rd., Collegeville, PA 19426. Global Blood Therapeutics has voluntarily requested withdrawal of its NDAs and has waived the expedited withdrawal procedures.",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24166/global-blood-therapeutics-withdrawal-of-approval-of-new-drug-application-for-oxbryta-voxelotor",
+      "signal_score": 92.0,
+      "metadata": {
+        "document_number": "2026-24166",
+        "document_type": "Notice",
+        "docket_ids": [],
+        "publication_date": "2026-11-30",
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24166.pdf"
+      },
+      "content_hash": "c08c689b1bf7deb349668e852f79f6899c9c2371599e20a6e47c5a02f0801ae0"
+    },
+    {
+      "source": "clinical_trials",
+      "external_id": "NCT03759379",
+      "entity_name": "Alnylam Pharmaceuticals",
+      "ticker": "ALNY",
+      "signal_type": "trial_results_posted",
+      "therapeutic_areas": [
+        "Amyloidosis, Hereditary",
+        "Transthyretin Amyloidosis"
+      ],
+      "timestamp": "2026-12-02T00:00:00Z",
+      "title": "[PHASE3 | COMPLETED] Alnylam Pharmaceuticals: HELIOS-A: A Study of Vutrisiran (ALN-TTRSC02) in Patients With Hereditary Transthyretin Amyloidosis (hATTR Amyloidosis)",
+      "summary": "Alnylam Pharmaceuticals (PHASE3) status: COMPLETED | indication: Amyloidosis, Hereditary, Transthyretin Amyloidosis | primary completion: 2020-11-10",
+      "raw_text": "NCT ID: NCT03759379\nSponsor: Alnylam Pharmaceuticals\nCollaborators: None\nPhase: PHASE3\nOverall Status: COMPLETED\nHas Posted Results: True\nEnrollment: 164\nPrimary Completion Date: 2020-11-10\nConditions: Amyloidosis, Hereditary, Transthyretin Amyloidosis\nInterventions: Patisiran (DRUG), Vutrisiran (DRUG)\nPrimary Outcomes: Change From Baseline in the Modified Neurologic Impairment Score +7 (mNIS+7) at Month 9 Between the Vutrisiran Group (HELIOS-A) and the External Placebo Comparator Group [APOLLO (NCT01960348)]\nBrief Summary: The purpose of this study is to evaluate the efficacy and safety of vutrisiran (ALN-TTRSC02) in participants with hereditary transthyretin amyloidosis (hATTR amyloidosis). Participants will receive vutrisiran subcutaneous (SC) injection once every 3 months (q3M) or the reference comparator patisiran intravenous (IV) injection once every 3 weeks (q3w) during the 18 month Treatment Period. This study will use the placebo arm of the APOLLO study (NCT01960348) as an external comparator for the primary and most other efficacy endpoints during the 18 Month Treatment Period. Following the 18 Month Treatment Period, all participants will be randomized to receive vutrisiran 50 mg SC injection once every 6 months (q6M) or vutrisiran 25 mg q3M in the Randomized Treatment Extension (RTE) Period. Upon implementation of Amendment 6, participants receiving vutrisiran SC 50 mg q6M will transition to vutrisiran SC 25 mg q3M at their next scheduled dosing.",
+      "url": "https://clinicaltrials.gov/study/NCT03759379",
+      "signal_score": 91.0,
+      "metadata": {
+        "nct_id": "NCT03759379",
+        "phases": [
+          "PHASE3"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": "",
+        "has_results": true,
+        "enrollment": 164,
+        "conditions": [
+          "Amyloidosis, Hereditary",
+          "Transthyretin Amyloidosis"
+        ],
+        "interventions": [
+          "Patisiran (DRUG)",
+          "Vutrisiran (DRUG)"
+        ],
+        "collaborators": [],
+        "primary_completion_date": "2020-11-10",
+        "last_update_post_date": "2026-12-02"
+      },
+      "content_hash": "0bbf0508ea14ff2e6e351a709ecff9792df5a50d370bfcf2ded13b8a69b694ac"
+    },
+    {
+      "source": "sec_edgar_8k",
+      "external_id": "0001213900-26-124694",
+      "entity_name": "Protara Therapeutics, Inc.",
+      "ticker": "TARA",
+      "signal_type": "sec_8k_regulatory",
+      "therapeutic_areas": [],
+      "timestamp": "2026-11-30T00:00:00Z",
+      "title": "[SEC 8-K | TARA] Food and Drug Administration (FDA); Protara's financial position; statements regarding the anticipated safety or efficacy of Protara's product candidates; and Protara's outlook for the remainder of the year and future periods.",
+      "summary": "Food and Drug Administration (FDA); Protara's financial position; statements regarding the anticipated safety or efficacy of Protara's product candidates; and Protara's outlook for the remainder of the year and future periods.",
+      "raw_text": "SEC Accession Number: 0001213900-26-124694\nRegistrant: Protara Therapeutics, Inc. (Ticker: TARA, CIK: 0001359931, SIC: 2836)\nForm: 8-K | Exhibit/Type: EX-99.4 | Items: 5.02, 7.01, 9.01\nFiling Date: 2026-11-30\nDocument URL: https://www.sec.gov/Archives/edgar/data/1359931/000121390026124694/ea031384701ex99-4.htm\nExtracted Text:\nEX-99.4 7 ea031384701ex99-4.htm CORPORATE PRESENTATION, DATED NOVEMBER 30, 2026 Exhibit 99.4 Corporate Presentation November 2026 2 Forward Looking Statements Statements contained in this presentation regarding matters that are not historical facts are \"forward looking statements\" within the meaning of the Private Securities Litigation Reform Act of 1995. Protara may, in some cases, use terms such as \"predicts,\" \"believes,\" \"potential,\" \"proposed,\" \"continue,\" \"designed,\" \"estimates,\" \"anticipates,\" \"expects,\" \"plans,\" \"intends,\" \"may,\" \"could,\" \"might,\" \"will,\" \"should\" or other words or expressions referencing future events, conditions or circumstances that convey uncertainty of future events or outcomes to identify these forward-looking statements. Such forward-looking statements include but are not limited to, statements regarding Protara's intentions, beliefs, projections, outlook, analyses or current expectations concerning, among other things: Protara's business strategy, including its development plans for its product candidates and plans regarding the timing or outcome of existing or future clinical trials (including the timing of any particular phases of such trials and the timing of the announcement of any data produced during such trials or phases thereof); statements related to expectations regarding interactions with the U.S. Food and Drug Administration (FDA); Protara's financial position; statements regarding the anticipated safety or efficacy of Protara's product candidates; and Protara's outlook for the remainder of the year and future periods. Because such statements are subject to risks and uncertainties, actual results may differ materially from those expressed or implied by such forward-looking statements. Factors that contribute to the uncertain nature of the forward-looking statements include: risks that Protara's financial guidance may not be as expected, as well as risks and uncertainties associated with: Protara's development programs, including the initiation and completion of non-clinical studies and clinical trials and the timing of required filings with the FDA and other regulatory agencies; general market conditions; changes in the competitive landscape; changes in Protara's strategic and commercial plans; Protara's ability to obtain sufficient financing to fund its strategic plans and commercialization efforts; having to use cash in ways or on timing other than expected; the impact of market volatility on cash reserves; failure to attract and retain management and key personnel; the impact of general U.S. and foreign, economic, industry, market, regulatory, political or public health conditions; and the risks and uncertainties associated with Protara's business and financial condition in general, including the risks and uncertainties described more fully under the caption \"Risk Factors\" and elsewhere in Protara's filings and reports with the United States Securities and Exchange Commission. All forward-looking statements contained in this presentation speak only as of the date on which they were made and are based on management's assumptions and estimates as of such date. Protara undertakes no obligation to update any forward-looking statements, whether as a result of the receipt of new information, the occurrence of future events or otherwise, except as required by law. \u00a92026 Protara Therapeutics. All Rights Reserved \u2013 Do Not Copy or Distribute Compelling NMIBC & LMs Results; Undervalued Portfolio TARA-002 in NMIBC (ADVANCED-2)1 70% CRR at 6 months 43% CRR at 12 months 68% Maintained their CR from six to 12 months Potential for top-tier durability with 49% estimated 12mo CR \u2022 Highly competitive response rates with potential for top tier 12-month durability. Best-in-class ease of use for physicians and patients \u2022 Enrollment on track to complete by year end and expect to submit BLA in mid-2028 \u2022 ADVANCED-3 trial intended to expand label and adoption TARA-002 in LMs (STARBORN-1)2 \u2022 BLA filing expected to initiate in 2H'2027 \u2022 Best in class data from registrational trial \u2022 De-risked program with potential for indication expansion and PRV IV Choline Chloride in PS (THRIVE-3) \u2022 THRIVE-3 registrational trial interim analysis expected by year-end \u2022 30K addressable patient population, ODD and orange book listable patent in U.S. (2041 exp.) 3 \u00a9 2026 Protara Therapeutics. All Rights Reserved \u2013 Do Not Copy or Distribute. | 100% Clinical success at 8 weeks 100% Durability of response at 32 weeks ",
+      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124694/ea031384701ex99-4.htm",
+      "signal_score": 90.0,
+      "metadata": {
+        "accession_number": "0001213900-26-124694",
+        "cik": "0001359931",
+        "sics": [
+          "2836"
+        ],
+        "form": "8-K",
+        "file_type": "EX-99.4",
+        "items": [
+          "5.02",
+          "7.01",
+          "9.01"
+        ],
+        "file_date": "2026-11-30",
+        "filename": "ea031384701ex99-4.htm"
+      },
+      "content_hash": "197e6babc1c3e923e4ed537373b0ad7f6c38dc40ff1475097f35ee6ad8ba8680"
+    },
+    {
+      "source": "sec_edgar_8k",
+      "external_id": "0001193125-26-480744",
+      "entity_name": "DBV Technologies S.A.",
+      "ticker": "DBVT",
+      "signal_type": "sec_8k_regulatory",
+      "therapeutic_areas": [],
+      "timestamp": "2026-11-30T00:00:00Z",
+      "title": "[SEC 8-K | DBVT] Food and Drug Administration (FDA) has accepted for review the Company\u2019s Biologics License Application (BLA) for the VIASKIN \u00ae Peanut Patch in children aged 4 through 7 years with peanut allergy.",
+      "summary": "Food and Drug Administration (FDA) has accepted for review the Company\u2019s Biologics License Application (BLA) for the VIASKIN \u00ae Peanut Patch in children aged 4 through 7 years with peanut allergy.",
+      "raw_text": "SEC Accession Number: 0001193125-26-480744\nRegistrant: DBV Technologies S.A. (Ticker: DBVT, CIK: 0001613780, SIC: 2836)\nForm: 8-K | Exhibit/Type: EX-99.1 | Items: 8.01, 9.01\nFiling Date: 2026-11-30\nDocument URL: https://www.sec.gov/Archives/edgar/data/1613780/000119312526480744/d149498dex991.htm\nExtracted Text:\nEX-99.1 2 d149498dex991.htm EX-99.1 EX-99.1 Exhibit 99.1 DBV Technologies Announces FDA Acceptance of Biologics License Application for the VIASKIN \u00ae Peanut Patch in Children Aged 4 through 7 Years \u2022 FDA has assigned a Standard Review timeline with a Prescription Drug User Fee Act (PDUFA) target action date of September 29, 2027 \u2022 If approved, the VIASKIN \u00ae Peanut Patch would be the only FDA-approved immunotherapy for peanut allergy available in the U.S. for children aged 4 through 7 years DBV Technologies (Euronext: DBV \u2013 ISIN: FR0010417345 \u2013 Nasdaq Stock Market: DBVT \u2013 CUSIP: 23306J309), a late-stage specialty biopharmaceutical company, today announced that the U.S. Food and Drug Administration (FDA) has accepted for review the Company\u2019s Biologics License Application (BLA) for the VIASKIN \u00ae Peanut Patch in children aged 4 through 7 years with peanut allergy. The FDA assigned a Standard Review with a Prescription Drug User Fee Act (PDUFA) target action date of September 29, 2027. The VIASKIN \u00ae Peanut Patch uses epicutaneous immunotherapy (EPIT), an innovative, non-oral, non-invasive approach to food allergy treatment that delivers small amounts of an allergen protein through the skin. By using the immune properties of the skin, the VIASKIN \u00ae Peanut Patch is designed to progressively desensitize children to peanut allergy. \u201c FDA\u2019s acceptance of our BLA for review is another milestone that brings DBV one step closer to delivering a new treatment option to children living with peanut allergy ,\u201d said Daniel Tass \u00e9 , Chief Executive Officer of DBV Technologies . \u201c We are excited about what lies ahead for DBV and look forward to working closely with the FDA throughout the review process.\u201d The next step in the FDA\u2019s BLA review process is the issuance of the Day 74 letter. Peanut allergy affects approximately one in 50 U.S. children, and nearly 80% of children with peanut allergy do not outgrow the condition. For these children and families, the burden of strict allergen avoidance, the risk of accidental exposure, and the associated uncertainty can persist throughout their lives. About DBV Technologies DBV Technologies is a late-stage biopharmaceutical company developing treatment options for food allergies and other immunologic conditions with significant unmet medical need. DBV is currently focused on investigating the use of its proprietary VIASKIN \u00ae patch technology to address food allergies, which are caused by a hypersensitive immune reaction and characterized by a range of symptoms varying in severity from mild to life-threatening anaphylaxis. Millions of people live with food allergies, including young children. Through epicutaneous immunotherapy (EPIT), the VIASKIN \u00ae Patch is designed to introduce microgram amounts of a biologically active compound to the immune system through intact skin. EPIT is a new class of non-invasive treatment that seeks to modify an individual\u2019s underlying allergy by re-educating the immune system to become desensitized to allergen by leveraging the skin\u2019s immune tolerizing properties. DBV is committed to transforming the care of food allergic people. The Company\u2019s BLA for the VIASKIN \u00ae Peanut Patch in children 4 through 7 years of age is under review by the FDA, and its VIASKIN \u00ae Peanut Patch program in peanut allergic toddlers (1 through 3 years of age) is ongoing. DBV Technologies is headquartered in Ch\u00e2tillon, France, with North American operations in Warren, NJ. The Company\u2019s ordinary shares are traded on segment B of Euronext Paris (Ticker: DBV, ISIN code: FR0010417345) and the Company\u2019s ADSs (each representing five ordinary shares) are traded on the Nasdaq Capital Market (Ticker: DBVT; CUSIP: 23306J309). For more information, please visit www.dbv-technologies.com and engage with us on X (formerly Twitter) and LinkedIn . Forward Looking Statements This press release may contain forward-looking statements, including statements regarding the therapeutic potential of VIASKIN \u00ae Peanut Patch and EPIT, DBV\u2019s planned regulatory and clinical efforts including timing and results of communications with regulatory agencies, and the ability of any of DBV\u2019s product candidates, if approved, to improve the lives of patients with food allergies. These forward-looking statements and estimates are not promises or guarantees and involve substantial risks and uncertainties. At this stage, DBV\u2019s product candidates have not been authorized for sale in any country. Among the factors that could cause actual",
+      "url": "https://www.sec.gov/Archives/edgar/data/1613780/000119312526480744/d149498dex991.htm",
+      "signal_score": 90.0,
+      "metadata": {
+        "accession_number": "0001193125-26-480744",
+        "cik": "0001613780",
+        "sics": [
+          "2836"
+        ],
+        "form": "8-K",
+        "file_type": "EX-99.1",
+        "items": [
+          "8.01",
+          "9.01"
+        ],
+        "file_date": "2026-11-30",
+        "filename": "d149498dex991.htm"
+      },
+      "content_hash": "6faeceee360bd9ad6563e87fd8df880b5bda8dc81a5ccb3ada558167ca48b9f2"
+    },
+    {
+      "source": "openfda_enforcement",
+      "external_id": "D-0193-2027",
+      "entity_name": "Teva Pharmaceuticals USA, Inc",
+      "ticker": "TEVA",
+      "signal_type": "fda_recall",
+      "therapeutic_areas": [
+        "Oncology, IO & Cell Therapy",
+        "Sterile Manufacturing & Generics Supply"
+      ],
+      "timestamp": "2026-11-25T00:00:00Z",
+      "title": "[FDA Class II Recall] Teva Pharmaceuticals USA, Inc: Product Mix-up: 50mg Dasatinib tablets found in two bottles of Dasatinib 100mg tablets.",
+      "summary": "Class II recall (D-0193-2027) by Teva Pharmaceuticals USA, Inc \u2014 Product Mix-up: 50mg Dasatinib tablets found in two bottles of Dasatinib 100mg tablets.",
+      "raw_text": "Recall Number: D-0193-2027\nRecalling Firm: Teva Pharmaceuticals USA, Inc\nClassification: Class II\nStatus: Ongoing\nReport Date: 20261125\nDistribution: Nationwide in the USA.\nProduct Description: Dasatinib Tablets, 100 mg, 30 Tablets per bottle, Rx only, Manufactured For: Teva Pharmaceuticals, Parsippany, NJ 07054.  NDC: 0480-5104-56\nReason for Recall: Product Mix-up: 50mg Dasatinib tablets found in two bottles of Dasatinib 100mg tablets.",
+      "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0193-2027%22",
+      "signal_score": 90.0,
+      "metadata": {
+        "recall_number": "D-0193-2027",
+        "event_id": "100273",
+        "classification": "Class II",
+        "status": "Ongoing",
+        "report_date": "20261125",
+        "distribution_pattern": "Nationwide in the USA.",
+        "voluntary_mandated": "Voluntary: Firm initiated"
+      },
+      "content_hash": "bd8a5535e3aafe9ae6bc4f2cb970ed191575cbb2693cfca0cb69645664b57852"
+    },
+    {
+      "source": "openfda_enforcement",
+      "external_id": "D-0183-2027",
+      "entity_name": "Unichem Pharmaceuticals USA Inc.",
+      "ticker": null,
+      "signal_type": "fda_recall",
+      "therapeutic_areas": [
+        "Sterile Manufacturing & Generics Supply"
+      ],
+      "timestamp": "2026-11-25T00:00:00Z",
+      "title": "[FDA Class II Recall] Unichem Pharmaceuticals USA Inc.: Presence of Foreign Substance",
+      "summary": "Class II recall (D-0183-2027) by Unichem Pharmaceuticals USA Inc. \u2014 Presence of Foreign Substance",
+      "raw_text": "Recall Number: D-0183-2027\nRecalling Firm: Unichem Pharmaceuticals USA Inc.\nClassification: Class II\nStatus: Ongoing\nReport Date: 20261125\nDistribution: U.S. Nationwide\nProduct Description: Amiodarone Hydrochloride Tablets, USP, 200 mg, 60 Tablets per bottle, Rx Only, Manufactured by: UNICHEM LABORATORIES LTD., Ind. Area, Meerut Road, Ghaziabad -201 003, India. Manufactured for: UNICHEM LABORATORIES (USA), INC., East Brunswick, NJ 08816.  NDC: 29300-359-16\nReason for Recall: Presence of Foreign Substance",
+      "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0183-2027%22",
+      "signal_score": 90.0,
+      "metadata": {
+        "recall_number": "D-0183-2027",
+        "event_id": "100290",
+        "classification": "Class II",
+        "status": "Ongoing",
+        "report_date": "20261125",
+        "distribution_pattern": "U.S. Nationwide",
+        "voluntary_mandated": "Voluntary: Firm initiated"
+      },
+      "content_hash": "072dc92e372bf75aed57a26e3de0cacf17d9a36eaca76201a28c04c761bc08d8"
+    },
+    {
+      "source": "openfda_enforcement",
+      "external_id": "D-0187-2027",
+      "entity_name": "SUN PHARMACEUTICAL INDUSTRIES INC",
+      "ticker": null,
+      "signal_type": "fda_recall",
+      "therapeutic_areas": [
+        "Sterile Manufacturing & Generics Supply"
+      ],
+      "timestamp": "2026-11-25T00:00:00Z",
+      "title": "[FDA Class II Recall] SUN PHARMACEUTICAL INDUSTRIES INC: Failed Dissolution Specifications: (OOS) results was observed for dissolution Test during the analysis performed at the",
+      "summary": "Class II recall (D-0187-2027) by SUN PHARMACEUTICAL INDUSTRIES INC \u2014 Failed Dissolution Specifications: (OOS) results was observed for dissolution Test during the analysis performed at the 12month Stability",
+      "raw_text": "Recall Number: D-0187-2027\nRecalling Firm: SUN PHARMACEUTICAL INDUSTRIES INC\nClassification: Class II\nStatus: Ongoing\nReport Date: 20261125\nDistribution: Nationwide within the U.S\nProduct Description: Sumatriptan and Naproxen Sodium Tablets, 85mg/500mg, 9-count bottle, Rx only, Northstar Healthcase Holdings Ltd., NDC 16714-891-01.\nReason for Recall: Failed Dissolution Specifications: (OOS) results was observed for dissolution Test during the analysis performed at the 12month Stability",
+      "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0187-2027%22",
+      "signal_score": 90.0,
+      "metadata": {
+        "recall_number": "D-0187-2027",
+        "event_id": "100207",
+        "classification": "Class II",
+        "status": "Ongoing",
+        "report_date": "20261125",
+        "distribution_pattern": "Nationwide within the U.S",
+        "voluntary_mandated": "Voluntary: Firm initiated"
+      },
+      "content_hash": "3564bf867077f1da30df0aa2abb7db5f9839e451aa9067a984d98d22490ab7af"
+    },
+    {
+      "source": "sec_edgar_8k",
+      "external_id": "0001534120-26-000059",
+      "entity_name": "Avalo Therapeutics, Inc.",
+      "ticker": "AVTX",
+      "signal_type": "sec_8k_clinical",
+      "therapeutic_areas": [],
+      "timestamp": "2026-12-01T00:00:00Z",
+      "title": "[SEC 8-K | AVTX] (Nasdaq: AVTX), a clinical-stage biotechnology company focused on developing therapies targeting the IL-1\u03b2 pathway for immune-mediated inflammatory diseases, today announced a new Phase 2 study of abdakibart in CPPD disease.",
+      "summary": "(Nasdaq: AVTX), a clinical-stage biotechnology company focused on developing therapies targeting the IL-1\u03b2 pathway for immune-mediated inflammatory diseases, today announced a new Phase 2 study of abdakibart in CPPD disease.",
+      "raw_text": "SEC Accession Number: 0001534120-26-000059\nRegistrant: Avalo Therapeutics, Inc. (Ticker: AVTX, CIK: 0001534120, SIC: 2834)\nForm: 8-K | Exhibit/Type: EX-99.1 | Items: 7.01, 8.01, 9.01\nFiling Date: 2026-12-01\nDocument URL: https://www.sec.gov/Archives/edgar/data/1534120/000153412026000059/ex-991cppdrelease.htm\nExtracted Text:\nEX-99.1 2 ex-991cppdrelease.htm EX-99.1 Document Exhibit 99.1 Avalo Therapeutics Expands Abdakibart Development Program with New Phase 2 Study in Calcium Pyrophosphate Deposition (CPPD) Disease \u2022 CPPD disease is an inflammatory joint disease caused by an immune-mediated reaction to the deposition of calcium pyrophosphate (CPP) crystals, which form in cartilage and may spread to joints and surrounding soft tissues, causing inflammation and potential joint damage \u2022 Currently there are no U.S. Food and Drug Administration (FDA) approved treatments for CPPD disease \u2022 Strong mechanistic rationale for blockade of IL-1\u03b2 in the treatment of CPPD disease \u2022 Phase 2 study expected to initiate in H1 2027 \u2022 Avalo\u2019s current cash, cash equivalents, and investments are expected to fund operations into 2029 and through the anticipated Phase 3 hidradenitis suppurativa (HS) topline data \u2022 Webcast scheduled for today, December 1, 2026, at 8:00 a.m. ET including management from Avalo and two CPPD focused key opinion leaders WAYNE, Pa., Dec. 1, 2026 \u2013 Avalo Therapeutics, Inc. (Nasdaq: AVTX), a clinical-stage biotechnology company focused on developing therapies targeting the IL-1\u03b2 pathway for immune-mediated inflammatory diseases, today announced a new Phase 2 study of abdakibart in CPPD disease. CPPD disease is an inflammatory joint disease caused by an immune-mediated reaction to the deposition of CPP crystals, which form in cartilage and may spread to joints and surrounding soft tissues, causing inflammation and potential joint damage. Chronic CPPD disease can impair mobility, limit the ability to perform activities of daily living, and lead to disability with increased care needs. There are currently no FDA-approved therapies to treat CPPD disease. \u201cCPPD disease is an attractive opportunity for Avalo because it may be the most common inflammatory arthritis in people over the age of 60, it is diagnosed and treated by rheumatology specialist physicians, and it is well-documented that IL-1\u03b2 plays a central role in the pathophysiology of this condition,\u201d said Garry Neil, MD, Chief Executive Officer of Avalo. \u201cWe believe now is the right time to advance this program given the robust, positive results from the LOTUS trial, the progress with our Phase 3 planning in hidradenitis suppurativa, and a strong financial position that enables us to pursue this expanded development strategy.\u201d \u201cDeveloping abdakibart as a potential treatment for CPPD disease is aligned with Avalo\u2019s focus on immune-mediated inflammatory diseases where IL-1\u03b2 is an important driver\u201d, stated Mittie Doyle, MD, FACR, Chief Medical Officer of Avalo. \u201cChronic inflammatory CPPD disease is an under-diagnosed form of inflammatory arthritis for which there are no FDA-approved therapies. We are excited to advance abdakibart into a randomized, placebo-controlled Phase 2 study in this emerging indication.\u201d Avalo\u2019s current cash, cash equivalents, and investments are expected to fund operations into 2029 and through anticipated Phase 3 HS topline data. Conference Call Information Avalo will host a live conference call and webcast at 8:00 a.m. Eastern Time on Tuesday, December 1, 2026, to discuss this update. 1 A live webcast will be available on the Events section of Avalo\u2019s website here . A copy of the slides being presented will be available via Avalo\u2019s website. To participate on the conference call, please dial (877) 407-8627 from the U.S. or +1 (201) 689-8544 from outside the U.S. In addition, following the completion of the call, a telephone replay will be accessible until December 8, 2026, by dialing (877) 660-6853 from the U.S. or +1 (201) 612-7415 from outside the U.S. and entering conference ID #13764045. Those who plan on participating are advised to join 15 minutes prior to the start time. A replay of the webcast will also be available under the \u201cNews/Events\u201d page in the Investors section of the Avalo\u2019s website approximately two hours after the call\u2019s conclusion. About Avalo Therapeutics Avalo Therapeutics is a clinical stage biotechnology company dedicated to developing therapeutics targeting the IL-1\u03b2 pathway for immune-mediated inflammatory diseases. Avalo is advancing its lead anti-IL-1\u03b2 monoclonal antibody (mAb) drug candidate, abdakibart, into a Phase 3 registrational program in hidradenitis suppurativa (HS), a chronic inflammatory skin condition that affects an estimated 1-4% of the population globally, as well as into a Phase 2 program in calcium pyrophosphate deposi",
+      "url": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000059/ex-991cppdrelease.htm",
+      "signal_score": 86.0,
+      "metadata": {
+        "accession_number": "0001534120-26-000059",
+        "cik": "0001534120",
+        "sics": [
+          "2834"
+        ],
+        "form": "8-K",
+        "file_type": "EX-99.1",
+        "items": [
+          "7.01",
+          "8.01",
+          "9.01"
+        ],
+        "file_date": "2026-12-01",
+        "filename": "ex-991cppdrelease.htm"
+      },
+      "content_hash": "c7f53318e7c736e7e073a701660c5bba16e20046831c515aec48903f417cd1c9"
+    },
+    {
+      "source": "sec_edgar_8k",
+      "external_id": "0001437749-26-038502",
+      "entity_name": "Moleculin Biotech, Inc.",
+      "ticker": "MBRX",
+      "signal_type": "sec_8k_clinical",
+      "therapeutic_areas": [
+        "Oncology, IO & Cell Therapy"
+      ],
+      "timestamp": "2026-12-01T00:00:00Z",
+      "title": "[SEC 8-K | MBRX] Moleculin Biotech, Inc. Form 8-K (EX-99.1) biotech clinical/regulatory filing",
+      "summary": "Moleculin Biotech, Inc. Form 8-K (EX-99.1) biotech clinical/regulatory filing",
+      "raw_text": "SEC Accession Number: 0001437749-26-038502\nRegistrant: Moleculin Biotech, Inc. (Ticker: MBRX, CIK: 0001659617, SIC: 2834)\nForm: 8-K | Exhibit/Type: EX-99.1 | Items: 7.01, 9.01\nFiling Date: 2026-12-01\nDocument URL: https://www.sec.gov/Archives/edgar/data/1659617/000143774926038502/ex_1052033.htm\nExtracted Text:\nEX-99.1 2 ex_1052033.htm EXHIBIT 99.1 ex_1052033.htm Exhibit 99.1 Moleculin Announces 99% of Surveyed Oncologists Would Consider Annamycin in Relapsed or Refractory AML 99 of 100 U.S. hematologists and oncologists surveyed would consider Annamycin for R/R AML patients eligible for intensive therapy, and 91 of 100 for patients not eligible, based on its blinded investigational profile; 78% report moderate-to-high likelihood of prescribing Findings identify the clinical attributes physicians will weigh as Moleculin approaches its anticipated first-quarter 2027 MIRACLE Part A readout in a population split between patients who failed intensive chemotherapy and patients who failed venetoclax-based regimens HOUSTON, December 1, 2026 /GlobeNewswire/ -- Moleculin Biotech, Inc. (Nasdaq: MBRX) (\u201cMoleculin\u201d or the \u201cCompany\u201d) today announced findings from a quantitative market research study of 100 U.S. hematologists and medical oncologists conducted by Research Partnership, an Inizio Ignite company, on behalf of the Company. Physicians evaluated Annamycin\u2019s investigational profile under a blinded designation. The results show 1) broad physician interest in prescribing Annamycin, 2) a clearly defined initial treatment population and 3) a set of clinical attributes physicians will weigh, as the Company approaches the anticipated first-quarter 2027 data readout from Part A of its pivotal MIRACLE trial. The breadth of physician response was the study\u2019s most striking finding. Presented with Annamycin\u2019s blinded investigational profile, 99 of 100 surveyed U.S. hematologists and medical oncologists said they would consider it for patients eligible for intensive therapy, and 91 of 100 said they would consider it for patients not eligible for intensive therapy. Overall, 78% reported a moderate-to-high likelihood of prescribing, 59% rated the profile very compelling, and physicians indicated they would consider Annamycin for approximately four of every 10 intensive-eligible and three of every 10 intensive-ineligible R/R AML patients. \u201cThese findings provide third-party evidence of the potential clinical relevance of Annamycin in a disease where physicians continue to face profound treatment challenges,\u201d said Walter Klemp, Chairman and Chief Executive Officer of Moleculin. \u201cWhat stands out is the breadth of that interest. When presented with Annamycin\u2019s investigational profile, 99 of 100 physicians would consider it for patients eligible for intensive therapy, and 91 of 100 would consider it for patients who are not. We believe that matters because fitness for intensive therapy is a spectrum, not a binary, and patients who have failed front-line venetoclax-based regimens are too often grouped as unfit by default. Our thesis is that an anthracycline designed to avoid cardiotoxicity and that is better tolerated than existing anthracyclines can extend intensive-style treatment to patients closer to the unfit end of that spectrum, and the profile physicians were evaluating disclosed substantial prior venetoclax exposure in the patients studied. Equally important, the research identifies the specific clinical characteristics driving physician interest: response rates, durability and the potential to reduce cardiac toxicity.\u201d Additional Key Findings \u25cf Unmet need remains substantial: 66% of physicians cited limited survival benefit as a leading unmet need in R/R AML, 57% cited limited durability of remission and disease control, and 53% cited limited options for patients without actionable biomarkers. Physicians report that on average 31% of their R/R AML patients have no actionable biomarker. Not more than 19% of physicians reported satisfaction with common legacy salvage regimens. \u25cf Efficacy drives interest; cardiac safety differentiates: In unaided reactions to the profile, 36% of physicians cited high response or complete remission rates and 14% cited the non-cardiotoxic mechanism. Asked what would most influence their use of Annamycin, 73% ranked CR/CRc response rate among their three most important efficacy factors and 62% ranked durable response; 62% ranked reduced risk of cardiotoxicity among their three most important safety factors and 75% ranked patient quality of life. \u25cf A clearly defined initial treatment population: Physicians identified fit, transplant-eligible R/R AML patients, particularly those without actionable biomarkers or with prior anthracycline exposure, as the patients for whom they would most likely prescribe Annamycin ",
+      "url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926038502/ex_1052033.htm",
+      "signal_score": 86.0,
+      "metadata": {
+        "accession_number": "0001437749-26-038502",
+        "cik": "0001659617",
+        "sics": [
+          "2834"
+        ],
+        "form": "8-K",
+        "file_type": "EX-99.1",
+        "items": [
+          "7.01",
+          "9.01"
+        ],
+        "file_date": "2026-12-01",
+        "filename": "ex_1052033.htm"
+      },
+      "content_hash": "cfe38126118693940f26dc2bbf6faad4018e0c14e7d12e154f4c2b70ed4eae95"
+    },
+    {
+      "source": "sec_edgar_8k",
+      "external_id": "0001728117-26-000129",
+      "entity_name": "Gossamer Bio, Inc.",
+      "ticker": "GOSS",
+      "signal_type": "sec_8k_regulatory",
+      "therapeutic_areas": [
+        "Respiratory, COPD & Immunology",
+        "Cardiovascular & Thrombosis"
+      ],
+      "timestamp": "2026-11-30T00:00:00Z",
+      "title": "[SEC 8-K | GOSS] Food and Drug Administration (\u201cFDA\u201d) has accepted the Company\u2019s New Drug Application (\u201cNDA\u201d) filing for seralutinib for the treatment of pulmonary arterial hypertension and granted a standard review.",
+      "summary": "Food and Drug Administration (\u201cFDA\u201d) has accepted the Company\u2019s New Drug Application (\u201cNDA\u201d) filing for seralutinib for the treatment of pulmonary arterial hypertension and granted a standard review.",
+      "raw_text": "SEC Accession Number: 0001728117-26-000129\nRegistrant: Gossamer Bio, Inc. (Ticker: GOSS, CIK: 0001728117, SIC: 2834)\nForm: 8-K | Exhibit/Type: 8-K | Items: 8.01\nFiling Date: 2026-11-30\nDocument URL: https://www.sec.gov/Archives/edgar/data/1728117/000172811726000129/goss-20261130.htm\nExtracted Text:\ngoss-20261130 0001728117 FALSE 0001728117 2026-11-30 2026-11-30 UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): November 30, 2026 GOSSAMER BIO, INC. (Exact name of Registrant as Specified in Its Charter) Delaware 001-38796 47-5461709 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 3115 Merryfield Row, Suite 120 San Diego , California , 92121 (Address of Principal Executive Offices) (Zip Code) ( 858 ) 684-1300 (Registrant\u2019s Telephone Number, Including Area Code) N/A (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instructions A.2. below): \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) \u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.0001 par value per share GOSS Nasdaq Global Select Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter). Emerging growth company \u2610 If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 8.01 Other Events. On November 30, 2026, Gossamer Bio, Inc. (the \u201cCompany\u201d) announced that the U.S. Food and Drug Administration (\u201cFDA\u201d) has accepted the Company\u2019s New Drug Application (\u201cNDA\u201d) filing for seralutinib for the treatment of pulmonary arterial hypertension and granted a standard review. The FDA has set a Prescription Drug User Fee Act (\u201cPDUFA\u201d) target action date of September 17, 2027, the goal date by which the FDA intends to complete its review of the application. FDA acceptance of the NDA filing satisfies the regulatory milestone for the second closing of the Company\u2019s previously announced private placement pursuant to that certain securities purchase agreement, dated as of August 20, 2026 (the \u201cAgreement\u201d), by and among the Company and the purchasers party thereto (the \u201cPurchasers\u201d). Subject to the satisfaction or waiver of the applicable closing conditions, the Purchasers are obligated to fund their respective commitments at the second closing, which is expected to provide up to approximately $125 million in additional gross proceeds to the Company. The Company expects the second closing to occur on or about December 7, 2026. Pursuant to the Agreement, the second closing is scheduled to occur on the fifth business day following the Company's delivery of written notice of achievement of the NDA acceptance milestone to the Purchasers, unless otherwise agreed by the Company and the Purchasers. At the second closing, the Purchasers will also receive FDA approval warrants for no additional consideration, which could provide up to approximately $100 million in additional gross proceeds upon FDA approval of seralutinib and exercise of such warrants for cash. Note Regarding Forward-Looking Statements. The Company cautions you that statements contained in this report regarding matters that are not historical facts are forward-looking statements. These statements are based on the Company\u2019s current beliefs and expectations. Such forward-looking statements include statements regarding: the FDA\u2019s review and potential approval of the NDA for seralutinib in PAH and the timing thereof; the PDUFA target action date and the timing and outcome of the FDA\u2019s review; the clinical and commercial potential of seralutinib; the Company\u2019s preparations for potential approval and commercialization; the amount and timing of proceeds from the second closing of the private place",
+      "url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000129/goss-20261130.htm",
+      "signal_score": 86.0,
+      "metadata": {
+        "accession_number": "0001728117-26-000129",
+        "cik": "0001728117",
+        "sics": [
+          "2834"
+        ],
+        "form": "8-K",
+        "file_type": "8-K",
+        "items": [
+          "8.01"
+        ],
+        "file_date": "2026-11-30",
+        "filename": "goss-20261130.htm"
+      },
+      "content_hash": "3a54818163db675db450ddf52deec7f37d79f40bb57e17a17a03ce32e47f6e0b"
+    },
+    {
+      "source": "openfda_enforcement",
+      "external_id": "D-0184-2027",
+      "entity_name": "Advanced Cosmetic Research Laboratories, Inc.",
+      "ticker": null,
+      "signal_type": "fda_recall",
+      "therapeutic_areas": [
+        "Sterile Manufacturing & Generics Supply"
+      ],
+      "timestamp": "2026-11-25T00:00:00Z",
+      "title": "[FDA Class II Recall] Advanced Cosmetic Research Laboratories, Inc.: CGMP Deviations",
+      "summary": "Class II recall (D-0184-2027) by Advanced Cosmetic Research Laboratories, Inc. \u2014 CGMP Deviations",
+      "raw_text": "Recall Number: D-0184-2027\nRecalling Firm: Advanced Cosmetic Research Laboratories, Inc.\nClassification: Class II\nStatus: Ongoing\nReport Date: 20261125\nDistribution: NY only\nProduct Description: shield labs BODY ACNE WASH (benzoyl peroxide10%), 8.5 fl oz / 250 mL bottles, Distributed by Shield Skin LLC, Miami, FL 333130 UPC 1 991284 72073 2\nReason for Recall: CGMP Deviations",
+      "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0184-2027%22",
+      "signal_score": 84.0,
+      "metadata": {
+        "recall_number": "D-0184-2027",
+        "event_id": "100219",
+        "classification": "Class II",
+        "status": "Ongoing",
+        "report_date": "20261125",
+        "distribution_pattern": "NY only",
+        "voluntary_mandated": "Voluntary: Firm initiated"
+      },
+      "content_hash": "8568fa6f9f676041f9eef44bf64b8dd80617641e172c261d890e471f8c8da022"
+    },
+    {
+      "source": "clinical_trials",
+      "external_id": "NCT04476043",
+      "entity_name": "Incyte Corporation",
+      "ticker": "INCY",
+      "signal_type": "trial_results_posted",
+      "therapeutic_areas": [
+        "Hidradenitis Suppurativa",
+        "Acne Inversa"
+      ],
+      "timestamp": "2026-12-02T00:00:00Z",
+      "title": "[PHASE2 | COMPLETED] Incyte Corporation: To Assess the Efficacy and Safety of INCB054707 in Participants With Hidradenitis Suppurativa",
+      "summary": "Incyte Corporation (PHASE2) status: COMPLETED | indication: Hidradenitis Suppurativa, Acne Inversa | primary completion: 2021-12-15",
+      "raw_text": "NCT ID: NCT04476043\nSponsor: Incyte Corporation\nCollaborators: None\nPhase: PHASE2\nOverall Status: COMPLETED\nHas Posted Results: True\nEnrollment: 209\nPrimary Completion Date: 2021-12-15\nConditions: Hidradenitis Suppurativa, Acne Inversa\nInterventions: INCB054707 (DRUG), Placebo (DRUG)\nPrimary Outcomes: Mean Change From Baseline in Abscess and Inflammatory Nodule (AN) Count at Week 16\nBrief Summary: To evaluate the efficacy and safety of INCB054707 in participants with hidradenitis suppurativa over a 16-week placebo-controlled treatment period followed by a 36-week open-label extension period. All eligible participants will be invited to continue treatment for an additional 48-week Long-term extension period (also open label).",
+      "url": "https://clinicaltrials.gov/study/NCT04476043",
+      "signal_score": 83.0,
+      "metadata": {
+        "nct_id": "NCT04476043",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": "",
+        "has_results": true,
+        "enrollment": 209,
+        "conditions": [
+          "Hidradenitis Suppurativa",
+          "Acne Inversa"
+        ],
+        "interventions": [
+          "INCB054707 (DRUG)",
+          "Placebo (DRUG)"
+        ],
+        "collaborators": [],
+        "primary_completion_date": "2021-12-15",
+        "last_update_post_date": "2026-12-02"
+      },
+      "content_hash": "fcc664dc3d444a045303a49c930a8eb98e50d37d372411b484d1cf446e15e896"
+    },
+    {
+      "source": "clinical_trials",
+      "external_id": "NCT05039099",
+      "entity_name": "AL-S Pharma",
+      "ticker": null,
+      "signal_type": "trial_results_posted",
+      "therapeutic_areas": [
+        "Alzheimer's & Neurodegeneration"
+      ],
+      "timestamp": "2026-12-02T00:00:00Z",
+      "title": "[PHASE2 | COMPLETED] AL-S Pharma: A Study to Evaluate, Safety, Tolerability, and PK of AP-101 in Participants With ALS",
+      "summary": "AL-S Pharma (PHASE2) status: COMPLETED | indication: Amyotrophic Lateral Sclerosis | primary completion: 2025-08-13",
+      "raw_text": "NCT ID: NCT05039099\nSponsor: AL-S Pharma\nCollaborators: None\nPhase: PHASE2\nOverall Status: COMPLETED\nHas Posted Results: True\nEnrollment: 73\nPrimary Completion Date: 2025-08-13\nConditions: Amyotrophic Lateral Sclerosis\nInterventions: AP-101 (DRUG), Placebo (DRUG)\nPrimary Outcomes: Participants With Treatment-Emergent Adverse Events (TEAE) and Treatment-Emergent Serious Adverse Events (TESAE) During the Double-Blind Period; Number of Participants With Abnormalities in Vital Signs, Clinical Laboratory Assessments, Physical and Neurological Examinations, and Electrocardiograms; Participants With Treatment-Emergent Anti-Drug Antibodies (ADAs) During the Double-Blind Period\nBrief Summary: The purpose of this study is to evaluate the safety, tolerability, PK, and PD of AP-101 in participants with fALS and sALS.",
+      "url": "https://clinicaltrials.gov/study/NCT05039099",
+      "signal_score": 83.0,
+      "metadata": {
+        "nct_id": "NCT05039099",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": "",
+        "has_results": true,
+        "enrollment": 73,
+        "conditions": [
+          "Amyotrophic Lateral Sclerosis"
+        ],
+        "interventions": [
+          "AP-101 (DRUG)",
+          "Placebo (DRUG)"
+        ],
+        "collaborators": [],
+        "primary_completion_date": "2025-08-13",
+        "last_update_post_date": "2026-12-02"
+      },
+      "content_hash": "a4755fcbb30dacd2e645fbcfa6760f187df7030a74f0ad1127bf6b198a060312"
+    },
+    {
+      "source": "clinical_trials",
+      "external_id": "NCT01678872",
+      "entity_name": "Oxford BioMedica",
+      "ticker": null,
+      "signal_type": "trial_terminated",
+      "therapeutic_areas": [
+        "Age-Related Macular Degeneration"
+      ],
+      "timestamp": "2026-12-02T00:00:00Z",
+      "title": "[PHASE1 | TERMINATED] Oxford BioMedica: A Follow-up Study to Evaluate the Safety of RetinoStat\u00ae in Patients With Age-Related Macular Degeneration",
+      "summary": "Oxford BioMedica (PHASE1) status: TERMINATED | indication: Age-Related Macular Degeneration | reason stopped: FDA agreed to allow trial to be terminated after all participants had been followed for at least 11 years (12 years post intervention). No further development currently planned. | primary completion: 2026-06-26",
+      "raw_text": "NCT ID: NCT01678872\nSponsor: Oxford BioMedica\nCollaborators: None\nPhase: PHASE1\nOverall Status: TERMINATED\nWhy Stopped: FDA agreed to allow trial to be terminated after all participants had been followed for at least 11 years (12 years post intervention). No further development currently planned.\nHas Posted Results: False\nEnrollment: 18\nPrimary Completion Date: 2026-06-26\nConditions: Age-Related Macular Degeneration\nInterventions: RetinoStat (DRUG)\nPrimary Outcomes: The incidence of adverse events\nBrief Summary: The purpose of this study is to examine the long term safety of an experimental gene transfer agent, RetinoStat\u00ae, designed to treat neovascular age-related macular degeneration.",
+      "url": "https://clinicaltrials.gov/study/NCT01678872",
+      "signal_score": 81.0,
+      "metadata": {
+        "nct_id": "NCT01678872",
+        "phases": [
+          "PHASE1"
+        ],
+        "overall_status": "TERMINATED",
+        "why_stopped": "FDA agreed to allow trial to be terminated after all participants had been followed for at least 11 years (12 years post intervention). No further development currently planned.",
+        "has_results": false,
+        "enrollment": 18,
+        "conditions": [
+          "Age-Related Macular Degeneration"
+        ],
+        "interventions": [
+          "RetinoStat (DRUG)"
+        ],
+        "collaborators": [],
+        "primary_completion_date": "2026-06-26",
+        "last_update_post_date": "2026-12-02"
+      },
+      "content_hash": "04346b73a208dbbcfb449b50a46947780acfe2cf49799bd7a140b52694dccac9"
+    },
+    {
+      "source": "clinical_trials",
+      "external_id": "NCT07277179",
+      "entity_name": "SPH-BIOCAD (HK) Limited",
+      "ticker": null,
+      "signal_type": "trial_completed",
+      "therapeutic_areas": [
+        "Ankylosing Spondylitis"
+      ],
+      "timestamp": "2026-12-02T00:00:00Z",
+      "title": "[PHASE3 | COMPLETED] SPH-BIOCAD (HK) Limited: Evaluate the Efficacy, Safety, and Pharmacokinetic Profile and Immunogenicity of Subcutaneous Netakimab in Chinese Adult Patients With Active Ankylosing Spondylitis",
+      "summary": "SPH-BIOCAD (HK) Limited (PHASE3) status: COMPLETED | indication: Ankylosing Spondylitis | primary completion: 2024-07-05",
+      "raw_text": "NCT ID: NCT07277179\nSponsor: SPH-BIOCAD (HK) Limited\nCollaborators: None\nPhase: PHASE3\nOverall Status: COMPLETED\nHas Posted Results: False\nEnrollment: 113\nPrimary Completion Date: 2024-07-05\nConditions: Ankylosing Spondylitis\nInterventions: Netakimab (DRUG), Placebo (DRUG)\nPrimary Outcomes: Proportion of patients achieving ASAS40\nBrief Summary: The goal of this clinical trial is to To evaluate the efficacy of subcutaneous (SC) Netakimab in adult Chinese patients with Active Ankylosing Spondylitis. Researchers will compare Netakimab to placebo to see if Netakimab works to treat Ankylosing Spondylitis.",
+      "url": "https://clinicaltrials.gov/study/NCT07277179",
+      "signal_score": 81.0,
+      "metadata": {
+        "nct_id": "NCT07277179",
+        "phases": [
+          "PHASE3"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": "",
+        "has_results": false,
+        "enrollment": 113,
+        "conditions": [
+          "Ankylosing Spondylitis"
+        ],
+        "interventions": [
+          "Netakimab (DRUG)",
+          "Placebo (DRUG)"
+        ],
+        "collaborators": [],
+        "primary_completion_date": "2024-07-05",
+        "last_update_post_date": "2026-12-02"
+      },
+      "content_hash": "259f845e81648cda274df782e7ae19f4d7be796c5c2ec869096e03a8eea3e57e"
+    },
+    {
+      "source": "uspto_odp",
+      "external_id": "PTE-2026-21711",
+      "entity_name": "Correction of Notices-ANDEMBRY; ANZUPGO; ANKTIVA; BIZENGRI; BRINSUPRI; DAYVIGO",
+      "ticker": "IBRX",
+      "signal_type": "patent_granted",
+      "therapeutic_areas": [
+        "Oncology, IO & Cell Therapy"
+      ],
+      "timestamp": "2026-10-23T00:00:00Z",
+      "title": "[USPTO/FDA Patent Extension | PTE-2026-21711] Correction of Notices-ANDEMBRY; ANZUPGO; ANKTIVA; BIZENGRI; BRINSUPRI; DAYVIGO: Regulatory Review Period Determination",
+      "summary": "FDA/USPTO Hatch-Waxman patent-term extension determination for Correction of Notices-ANDEMBRY; ANZUPGO; ANKTIVA; BIZENGRI; BRINSUPRI; DAYVIGO (2026-10-23).",
+      "raw_text": "Hatch-Waxman Patent Extension Notice: PTE-2026-21711 (Federal Register 2026-21711)\nCovered Drug/Biologic: Correction of Notices-ANDEMBRY; ANZUPGO; ANKTIVA; BIZENGRI; BRINSUPRI; DAYVIGO\nPublication Date: 2026-10-23\nTitle: Determination of Regulatory Review Period for Purposes of Patent Extension; Correction of Notices-ANDEMBRY; ANZUPGO; ANKTIVA; BIZENGRI; BRINSUPRI; DAYVIGO\nAbstract: The Food and Drug Administration (FDA) is announcing corrections to the notices of Determination of Regulatory Review Period for Purposes of Patent Extension for ANDEMBRY; ANZUPGO; ANKTIVA; BIZENGRI; BRINSUPRI; and DAYVIGO. The original determinations were announced in the Federal Registers of August 10, 2026 (BRINSUPRI, DAYVIGO), August 17, 2026 (BIZENGRI), and September 9, 2026 (ANDEMBRY, ANZUPGO, ANKTIVA). Those notices correctly identified the dates on which the testing and approval phases began and ended but incorrectly stated the length of the regulatory review period due to calculation errors. No other changes are made.",
+      "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21711/determination-of-regulatory-review-period-for-purposes-of-patent-extension-correction-of",
+      "signal_score": 80.0,
+      "metadata": {
+        "document_number": "2026-21711",
+        "drug_product": "Correction of Notices-ANDEMBRY; ANZUPGO; ANKTIVA; BIZENGRI; BRINSUPRI; DAYVIGO",
+        "publication_date": "2026-10-23",
+        "patent_channel": "hatch_waxman_pte"
+      },
+      "content_hash": "2a6f656582eb5b74cca51f6535bea04e941870bd9ba1c0a66e762e96e11e5346"
+    },
+    {
+      "source": "uspto_odp",
+      "external_id": "PTE-2026-20766",
+      "entity_name": "MONOFERRIC",
+      "ticker": null,
+      "signal_type": "patent_granted",
+      "therapeutic_areas": [
+        "Cardiovascular & Thrombosis"
+      ],
+      "timestamp": "2026-10-09T00:00:00Z",
+      "title": "[USPTO/FDA Patent Extension | PTE-2026-20766] MONOFERRIC: Regulatory Review Period Determination",
+      "summary": "FDA/USPTO Hatch-Waxman patent-term extension determination for MONOFERRIC (2026-10-09).",
+      "raw_text": "Hatch-Waxman Patent Extension Notice: PTE-2026-20766 (Federal Register 2026-20766)\nCovered Drug/Biologic: MONOFERRIC\nPublication Date: 2026-10-09\nTitle: Determination of Regulatory Review Period for Purposes of Patent Extension; MONOFERRIC\nAbstract: The Food and Drug Administration (FDA or the Agency) has determined the regulatory review period for MONOFERRIC and is publishing this notice of that determination as required by law. FDA has made the determination because of the submission of an application to the Director of the U.S. Patent and Trademark Office (USPTO), Department of Commerce, for the extension of a patent which claims that human drug product.",
+      "url": "https://www.federalregister.gov/documents/2026/10/09/2026-20766/determination-of-regulatory-review-period-for-purposes-of-patent-extension-monoferric",
+      "signal_score": 80.0,
+      "metadata": {
+        "document_number": "2026-20766",
+        "drug_product": "MONOFERRIC",
+        "publication_date": "2026-10-09",
+        "patent_channel": "hatch_waxman_pte"
+      },
+      "content_hash": "3943d28ebaa215c5bec3de4eaaeca06c595b6b295353fd707eed5f8958b42186"
+    },
+    {
+      "source": "uspto_odp",
+      "external_id": "PTE-2026-18300",
+      "entity_name": "ANDEMBRY",
+      "ticker": null,
+      "signal_type": "patent_granted",
+      "therapeutic_areas": [],
+      "timestamp": "2026-09-09T00:00:00Z",
+      "title": "[USPTO/FDA Patent Extension | PTE-2026-18300] ANDEMBRY: Regulatory Review Period Determination",
+      "summary": "FDA/USPTO Hatch-Waxman patent-term extension determination for ANDEMBRY (2026-09-09).",
+      "raw_text": "Hatch-Waxman Patent Extension Notice: PTE-2026-18300 (Federal Register 2026-18300)\nCovered Drug/Biologic: ANDEMBRY\nPublication Date: 2026-09-09\nTitle: Determination of Regulatory Review Period for Purposes of Patent Extension; ANDEMBRY\nAbstract: The Food and Drug Administration (FDA or the Agency) has determined the regulatory review period for ANDEMBRY and is publishing this notice of that determination as required by law. FDA has made the determination because of the submission of an application to the Director of the U.S. Patent and Trademark Office (USPTO), Department of Commerce, for the extension of patents which claim that human biological product.",
+      "url": "https://www.federalregister.gov/documents/2026/09/09/2026-18300/determination-of-regulatory-review-period-for-purposes-of-patent-extension-andembry",
+      "signal_score": 80.0,
+      "metadata": {
+        "document_number": "2026-18300",
+        "drug_product": "ANDEMBRY",
+        "publication_date": "2026-09-09",
+        "patent_channel": "hatch_waxman_pte"
+      },
+      "content_hash": "1e27de911aa627db8c8ba70bcf81b61466174da29df166f60dcb77c9179dba7a"
+    },
+    {
+      "source": "uspto_odp",
+      "external_id": "PTE-2026-18298",
+      "entity_name": "ANZUPGO",
+      "ticker": null,
+      "signal_type": "patent_granted",
+      "therapeutic_areas": [],
+      "timestamp": "2026-09-09T00:00:00Z",
+      "title": "[USPTO/FDA Patent Extension | PTE-2026-18298] ANZUPGO: Regulatory Review Period Determination",
+      "summary": "FDA/USPTO Hatch-Waxman patent-term extension determination for ANZUPGO (2026-09-09).",
+      "raw_text": "Hatch-Waxman Patent Extension Notice: PTE-2026-18298 (Federal Register 2026-18298)\nCovered Drug/Biologic: ANZUPGO\nPublication Date: 2026-09-09\nTitle: Determination of Regulatory Review Period for Purposes of Patent Extension; ANZUPGO\nAbstract: The Food and Drug Administration (FDA or the Agency) has determined the regulatory review period for ANZUPGO and is publishing this notice of that determination as required by law. FDA has made the determination because of the submission of an application to the Director of the U.S. Patent and Trademark Office (USPTO), Department of Commerce, for the extension of a patent which claims that human drug product.",
+      "url": "https://www.federalregister.gov/documents/2026/09/09/2026-18298/determination-of-regulatory-review-period-for-purposes-of-patent-extension-anzupgo",
+      "signal_score": 80.0,
+      "metadata": {
+        "document_number": "2026-18298",
+        "drug_product": "ANZUPGO",
+        "publication_date": "2026-09-09",
+        "patent_channel": "hatch_waxman_pte"
+      },
+      "content_hash": "d998e447be179d5ec5b0a163eca645fd67ca52a5c829b95c99692afcee5d363b"
+    },
+    {
+      "source": "uspto_odp",
+      "external_id": "PTE-2026-18297",
+      "entity_name": "ANKTIVA",
+      "ticker": "IBRX",
+      "signal_type": "patent_granted",
+      "therapeutic_areas": [
+        "Oncology, IO & Cell Therapy"
+      ],
+      "timestamp": "2026-09-09T00:00:00Z",
+      "title": "[USPTO/FDA Patent Extension | PTE-2026-18297] ANKTIVA: Regulatory Review Period Determination",
+      "summary": "FDA/USPTO Hatch-Waxman patent-term extension determination for ANKTIVA (2026-09-09).",
+      "raw_text": "Hatch-Waxman Patent Extension Notice: PTE-2026-18297 (Federal Register 2026-18297)\nCovered Drug/Biologic: ANKTIVA\nPublication Date: 2026-09-09\nTitle: Determination of Regulatory Review Period for Purposes of Patent Extension; ANKTIVA\nAbstract: The Food and Drug Administration (FDA or the Agency) has determined the regulatory review period for ANKTIVA and is publishing this notice of that determination as required by law. FDA has made the determination because of the submission of an application to the Director of the U.S. Patent and Trademark Office (USPTO), Department of Commerce, for the extension of patents which claim that human biological product.",
+      "url": "https://www.federalregister.gov/documents/2026/09/09/2026-18297/determination-of-regulatory-review-period-for-purposes-of-patent-extension-anktiva",
+      "signal_score": 80.0,
+      "metadata": {
+        "document_number": "2026-18297",
+        "drug_product": "ANKTIVA",
+        "publication_date": "2026-09-09",
+        "patent_channel": "hatch_waxman_pte"
+      },
+      "content_hash": "38c5f1a08ffe5063c3bf7565a5ce8b0c2b552d32824ddb85e5de444263972f5f"
+    },
+    {
+      "source": "uspto_odp",
+      "external_id": "PTE-2026-16713",
+      "entity_name": "BIZENGRI",
+      "ticker": null,
+      "signal_type": "patent_granted",
+      "therapeutic_areas": [],
+      "timestamp": "2026-08-17T00:00:00Z",
+      "title": "[USPTO/FDA Patent Extension | PTE-2026-16713] BIZENGRI: Regulatory Review Period Determination",
+      "summary": "FDA/USPTO Hatch-Waxman patent-term extension determination for BIZENGRI (2026-08-17).",
+      "raw_text": "Hatch-Waxman Patent Extension Notice: PTE-2026-16713 (Federal Register 2026-16713)\nCovered Drug/Biologic: BIZENGRI\nPublication Date: 2026-08-17\nTitle: Determination of Regulatory Review Period for Purposes of Patent Extension; BIZENGRI\nAbstract: The Food and Drug Administration (FDA or the Agency) has determined the regulatory review period for BIZENGRI and is publishing this notice of that determination as required by law. FDA has made the determination because of the submission of an application to the Director of the U.S. Patent and Trademark Office (USPTO), Department of Commerce, for the extension of a patent which claims that human biological product.",
+      "url": "https://www.federalregister.gov/documents/2026/08/17/2026-16713/determination-of-regulatory-review-period-for-purposes-of-patent-extension-bizengri",
+      "signal_score": 80.0,
+      "metadata": {
+        "document_number": "2026-16713",
+        "drug_product": "BIZENGRI",
+        "publication_date": "2026-08-17",
+        "patent_channel": "hatch_waxman_pte"
+      },
+      "content_hash": "96e51d53a3489e325f4ec58065d74a91e40a538ae44151b35bcc03c06cd1f466"
+    },
+    {
+      "source": "uspto_odp",
+      "external_id": "PTE-2026-16247",
+      "entity_name": "BRINSUPRI",
+      "ticker": null,
+      "signal_type": "patent_granted",
+      "therapeutic_areas": [],
+      "timestamp": "2026-08-10T00:00:00Z",
+      "title": "[USPTO/FDA Patent Extension | PTE-2026-16247] BRINSUPRI: Regulatory Review Period Determination",
+      "summary": "FDA/USPTO Hatch-Waxman patent-term extension determination for BRINSUPRI (2026-08-10).",
+      "raw_text": "Hatch-Waxman Patent Extension Notice: PTE-2026-16247 (Federal Register 2026-16247)\nCovered Drug/Biologic: BRINSUPRI\nPublication Date: 2026-08-10\nTitle: Determination of Regulatory Review Period for Purposes of Patent Extension; BRINSUPRI\nAbstract: The Food and Drug Administration (FDA or the Agency) has determined the regulatory review period for BRINSUPRI and is publishing this notice of that determination as required by law. FDA has made the determination because of the submission of an application to the Director of the U.S. Patent and Trademark Office (USPTO), Department of Commerce, for the extension of a patent which claims that human drug product.",
+      "url": "https://www.federalregister.gov/documents/2026/08/10/2026-16247/determination-of-regulatory-review-period-for-purposes-of-patent-extension-brinsupri",
+      "signal_score": 80.0,
+      "metadata": {
+        "document_number": "2026-16247",
+        "drug_product": "BRINSUPRI",
+        "publication_date": "2026-08-10",
+        "patent_channel": "hatch_waxman_pte"
+      },
+      "content_hash": "41e63aac55cb41d22e5604d5bea2f7e08c8ca84b67c9648a30a21ffc416a8d1e"
+    },
+    {
+      "source": "uspto_odp",
+      "external_id": "PTE-2026-16246",
+      "entity_name": "DAYVIGO",
+      "ticker": null,
+      "signal_type": "patent_granted",
+      "therapeutic_areas": [],
+      "timestamp": "2026-08-10T00:00:00Z",
+      "title": "[USPTO/FDA Patent Extension | PTE-2026-16246] DAYVIGO: Regulatory Review Period Determination",
+      "summary": "FDA/USPTO Hatch-Waxman patent-term extension determination for DAYVIGO (2026-08-10).",
+      "raw_text": "Hatch-Waxman Patent Extension Notice: PTE-2026-16246 (Federal Register 2026-16246)\nCovered Drug/Biologic: DAYVIGO\nPublication Date: 2026-08-10\nTitle: Determination of Regulatory Review Period for Purposes of Patent Extension; DAYVIGO\nAbstract: The Food and Drug Administration (FDA or the Agency) has determined the regulatory review period for DAYVIGO and is publishing this notice of that determination as required by law. FDA has made the determination because of the submission of an application to the Director of the U.S. Patent and Trademark Office (USPTO), Department of Commerce, for the extension of a patent which claims that human drug product.",
+      "url": "https://www.federalregister.gov/documents/2026/08/10/2026-16246/determination-of-regulatory-review-period-for-purposes-of-patent-extension-dayvigo",
+      "signal_score": 80.0,
+      "metadata": {
+        "document_number": "2026-16246",
+        "drug_product": "DAYVIGO",
+        "publication_date": "2026-08-10",
+        "patent_channel": "hatch_waxman_pte"
+      },
+      "content_hash": "dae344221f35a8ed3e2972094cca463b4c4682ba79a9f46da7ac576a97e341b0"
+    },
+    {
+      "source": "uspto_odp",
+      "external_id": "PTE-2026-13006",
+      "entity_name": "VYALEV",
+      "ticker": null,
+      "signal_type": "patent_granted",
+      "therapeutic_areas": [],
+      "timestamp": "2026-06-29T00:00:00Z",
+      "title": "[USPTO/FDA Patent Extension | PTE-2026-13006] VYALEV: Regulatory Review Period Determination",
+      "summary": "FDA/USPTO Hatch-Waxman patent-term extension determination for VYALEV (2026-06-29).",
+      "raw_text": "Hatch-Waxman Patent Extension Notice: PTE-2026-13006 (Federal Register 2026-13006)\nCovered Drug/Biologic: VYALEV\nPublication Date: 2026-06-29\nTitle: Determination of Regulatory Review Period for Purposes of Patent Extension; VYALEV\nAbstract: The Food and Drug Administration (FDA or the Agency) has determined the regulatory review period for VYALEV and is publishing this notice of that determination as required by law. FDA has made the determination because of the submission of applications to the Director of the U.S. Patent and Trademark Office (USPTO), Department of Commerce, for the extension of a patent which claims that human drug product.",
+      "url": "https://www.federalregister.gov/documents/2026/06/29/2026-13006/determination-of-regulatory-review-period-for-purposes-of-patent-extension-vyalev",
+      "signal_score": 80.0,
+      "metadata": {
+        "document_number": "2026-13006",
+        "drug_product": "VYALEV",
+        "publication_date": "2026-06-29",
+        "patent_channel": "hatch_waxman_pte"
+      },
+      "content_hash": "21d3a1071acdeaa169e08675ca976b29e56764d86ea8e961bb2e0deb02a701d8"
+    },
+    {
+      "source": "uspto_odp",
+      "external_id": "PTE-2026-10190",
+      "entity_name": "Submission for Office of Management and Budget Review; Comment Request; Patent Term Restoration; Due Diligence Petitions; Filing, Format, and Content of Petitions",
+      "ticker": null,
+      "signal_type": "patent_granted",
+      "therapeutic_areas": [],
+      "timestamp": "2026-05-21T00:00:00Z",
+      "title": "[USPTO/FDA Patent Extension | PTE-2026-10190] Submission for Office of Management and Budget Review; Comment Request; Patent Term Restoration; Due Diligence Petitions; Filing, Format, and Content of Petitions: Regulatory Review Period Determination",
+      "summary": "FDA/USPTO Hatch-Waxman patent-term extension determination for Submission for Office of Management and Budget Review; Comment Request; Patent Term Restoration; Due Diligence Petitions; Filing, Format, and Content of Petitions (2026-05-21).",
+      "raw_text": "Hatch-Waxman Patent Extension Notice: PTE-2026-10190 (Federal Register 2026-10190)\nCovered Drug/Biologic: Submission for Office of Management and Budget Review; Comment Request; Patent Term Restoration; Due Diligence Petitions; Filing, Format, and Content of Petitions\nPublication Date: 2026-05-21\nTitle: Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Patent Term Restoration; Due Diligence Petitions; Filing, Format, and Content of Petitions\nAbstract: The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
+      "url": "https://www.federalregister.gov/documents/2026/05/21/2026-10190/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
+      "signal_score": 80.0,
+      "metadata": {
+        "document_number": "2026-10190",
+        "drug_product": "Submission for Office of Management and Budget Review; Comment Request; Patent Term Restoration; Due Diligence Petitions; Filing, Format, and Content of Petitions",
+        "publication_date": "2026-05-21",
+        "patent_channel": "hatch_waxman_pte"
+      },
+      "content_hash": "9dc1bdab391199d48f940ddca35a35d94edf1f5b4a42d1c99fa1dd976edd3a0c"
+    },
+    {
+      "source": "uspto_odp",
+      "external_id": "PTE-2026-07422",
+      "entity_name": "UNLOXCYT",
+      "ticker": null,
+      "signal_type": "patent_granted",
+      "therapeutic_areas": [],
+      "timestamp": "2026-04-16T00:00:00Z",
+      "title": "[USPTO/FDA Patent Extension | PTE-2026-07422] UNLOXCYT: Regulatory Review Period Determination",
+      "summary": "FDA/USPTO Hatch-Waxman patent-term extension determination for UNLOXCYT (2026-04-16).",
+      "raw_text": "Hatch-Waxman Patent Extension Notice: PTE-2026-07422 (Federal Register 2026-07422)\nCovered Drug/Biologic: UNLOXCYT\nPublication Date: 2026-04-16\nTitle: Determination of Regulatory Review Period for Purposes of Patent Extension; UNLOXCYT\nAbstract: The Food and Drug Administration (FDA or the Agency) has determined the regulatory review period for UNLOXCYT and is publishing this notice of that determination as required by law. FDA has made the determination because of the submission of an application to the Director of the U.S. Patent and Trademark Office (USPTO), Department of Commerce, for the extension of a patent which claims that human biological product.",
+      "url": "https://www.federalregister.gov/documents/2026/04/16/2026-07422/determination-of-regulatory-review-period-for-purposes-of-patent-extension-unloxcyt",
+      "signal_score": 80.0,
+      "metadata": {
+        "document_number": "2026-07422",
+        "drug_product": "UNLOXCYT",
+        "publication_date": "2026-04-16",
+        "patent_channel": "hatch_waxman_pte"
+      },
+      "content_hash": "837d82d1bb219398950615bb8bd4774ffcff8313a1e86036b4a682dab4684acf"
+    },
+    {
+      "source": "uspto_odp",
+      "external_id": "PTE-2026-06483",
+      "entity_name": "INJECTAFER",
+      "ticker": null,
+      "signal_type": "patent_granted",
+      "therapeutic_areas": [],
+      "timestamp": "2026-04-03T00:00:00Z",
+      "title": "[USPTO/FDA Patent Extension | PTE-2026-06483] INJECTAFER: Regulatory Review Period Determination",
+      "summary": "FDA/USPTO Hatch-Waxman patent-term extension determination for INJECTAFER (2026-04-03).",
+      "raw_text": "Hatch-Waxman Patent Extension Notice: PTE-2026-06483 (Federal Register 2026-06483)\nCovered Drug/Biologic: INJECTAFER\nPublication Date: 2026-04-03\nTitle: Determination of Regulatory Review Period for Purposes of Patent Extension; INJECTAFER\nAbstract: The Food and Drug Administration (FDA or the Agency) has determined the regulatory review period for INJECTAFER and is publishing this notice of that determination as required by law. FDA has made the determination because of the submission of an application to the Director of the U.S. Patent and Trademark Office (USPTO), Department of Commerce, for the extension of a patent which claims that human drug product.",
+      "url": "https://www.federalregister.gov/documents/2026/04/03/2026-06483/determination-of-regulatory-review-period-for-purposes-of-patent-extension-injectafer",
+      "signal_score": 80.0,
+      "metadata": {
+        "document_number": "2026-06483",
+        "drug_product": "INJECTAFER",
+        "publication_date": "2026-04-03",
+        "patent_channel": "hatch_waxman_pte"
+      },
+      "content_hash": "8478d81a84432d04e5da995df1915e6a3de0569853c0a773c3d0375dea46b113"
+    },
+    {
+      "source": "openfda_drugsfda",
+      "external_id": "NDA019670-38",
+      "entity_name": "BAYER HEALTHCARE LLC",
+      "ticker": "BAYRY",
+      "signal_type": "fda_approval",
+      "therapeutic_areas": [],
+      "timestamp": "2026-11-13T00:00:00Z",
+      "title": "[FDA Approval | NDA019670] BAYER HEALTHCARE LLC: CLARITIN-D (SUPPL - Manufacturing (CMC))",
+      "summary": "FDA approved NDA019670 (CLARITIN-D) for BAYER HEALTHCARE LLC; priority=N/A, date=20261113",
+      "raw_text": "Application Number: NDA019670\nSponsor: BAYER HEALTHCARE LLC\nBrand Name(s): CLARITIN-D\nActive Ingredients: LORATADINE, PSEUDOEPHEDRINE SULFATE\nLatest Approved Submission: SUPPL-38 (Manufacturing (CMC))\nReview Priority: N/A\nApproval Date: 20261113",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=019670",
+      "signal_score": 74.0,
+      "metadata": {
+        "application_number": "NDA019670",
+        "brand_names": [
+          "CLARITIN-D"
+        ],
+        "active_ingredients": [
+          "LORATADINE",
+          "PSEUDOEPHEDRINE SULFATE"
+        ],
+        "submission_type": "SUPPL",
+        "submission_class": "Manufacturing (CMC)",
+        "review_priority": "N/A",
+        "approval_date": "20261113"
+      },
+      "content_hash": "5c3a85224904149fc9f693fb8478cc5920cb18c4b0a221dcfd447edff40099ed"
+    },
+    {
+      "source": "clinical_trials",
+      "external_id": "NCT03539536",
+      "entity_name": "AbbVie",
+      "ticker": "ABBV",
+      "signal_type": "trial_completed",
+      "therapeutic_areas": [
+        "Oncology, IO & Cell Therapy"
+      ],
+      "timestamp": "2026-12-02T00:00:00Z",
+      "title": "[PHASE2 | COMPLETED] AbbVie: Study of Telisotuzumab Vedotin (ABBV-399) in Participants With Previously Treated c-Met+ Non-Small Cell Lung Cancer",
+      "summary": "AbbVie (PHASE2) status: COMPLETED | indication: Non-small Cell Lung Cancer | primary completion: 2026-11-02",
+      "raw_text": "NCT ID: NCT03539536\nSponsor: AbbVie\nCollaborators: None\nPhase: PHASE2\nOverall Status: COMPLETED\nHas Posted Results: False\nEnrollment: 270\nPrimary Completion Date: 2026-11-02\nConditions: Non-small Cell Lung Cancer\nInterventions: Telisotuzumab vedotin (DRUG)\nPrimary Outcomes: Overall Response Rate (ORR) (Stage 1 and Stage 2); Number of Participants with Adverse Events (Alternate dose cohort)\nBrief Summary: This study is designed to identify the target Non-Small Cell Lung Cancer (NSCLC) population(s) that overexpress c-Met (c-Met+) best suited for telisotuzumab vedotin therapy in the second line or third line setting (Stage 1) and then to expand the group(s) to further evaluate efficacy in the selected population(s) (Stage 2). After the Stage 2 global enrollment is completed, an additional cohort at an alternate dose level will evaluate the safety and efficacy of telisotuzumab vedotin (Stage 3).",
+      "url": "https://clinicaltrials.gov/study/NCT03539536",
+      "signal_score": 73.0,
+      "metadata": {
+        "nct_id": "NCT03539536",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": "",
+        "has_results": false,
+        "enrollment": 270,
+        "conditions": [
+          "Non-small Cell Lung Cancer"
+        ],
+        "interventions": [
+          "Telisotuzumab vedotin (DRUG)"
+        ],
+        "collaborators": [],
+        "primary_completion_date": "2026-11-02",
+        "last_update_post_date": "2026-12-02"
+      },
+      "content_hash": "e1efee88f85d1b34dee6da31f84ecb34f1e3a2329087463f36dca503cedbea70"
+    },
+    {
+      "source": "clinical_trials",
+      "external_id": "NCT02446093",
+      "entity_name": "Candel Therapeutics, Inc.",
+      "ticker": null,
+      "signal_type": "trial_completed",
+      "therapeutic_areas": [
+        "Oncology, IO & Cell Therapy"
+      ],
+      "timestamp": "2026-12-02T00:00:00Z",
+      "title": "[PHASE2 | COMPLETED] Candel Therapeutics, Inc.: Neoadjuvant CAN-2409 in Combination With Chemoradiation or Stereotactic Body Radiation Therapy for Borderline Resectable Pancreatic Adenocarcinoma",
+      "summary": "Candel Therapeutics, Inc. (PHASE2) status: COMPLETED | indication: Borderline Resectable Pancreatic Adenocarcinoma | primary completion: 2025-11-30",
+      "raw_text": "NCT ID: NCT02446093\nSponsor: Candel Therapeutics, Inc.\nCollaborators: Mayo Clinic\nPhase: PHASE2\nOverall Status: COMPLETED\nHas Posted Results: False\nEnrollment: 26\nPrimary Completion Date: 2025-11-30\nConditions: Borderline Resectable Pancreatic Adenocarcinoma\nInterventions: Aglatimagene besadenovec (BIOLOGICAL), Chemoradiation (RADIATION), Stereotactic body radiation therapy (RADIATION), Surgery (PROCEDURE)\nPrimary Outcomes: Safety grade by CTCAE version 4.0; Survival Rate\nBrief Summary: The purpose of this study is to characterize the safety, preliminary efficacy, and immune biologic activity of CAN-2409 + prodrug (valacyclovir or acyclovir) in subjects with borderline resectable pancreatic cancer who are being treated with neoadjuvant chemoradiation (CR) or stereotactic body radiation therapy (SBRT). The Standard of Care (SOC) Control arm will be used as a benchmark for informal comparisons of efficacy, safety, and biomarkers.",
+      "url": "https://clinicaltrials.gov/study/NCT02446093",
+      "signal_score": 73.0,
+      "metadata": {
+        "nct_id": "NCT02446093",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": "",
+        "has_results": false,
+        "enrollment": 26,
+        "conditions": [
+          "Borderline Resectable Pancreatic Adenocarcinoma"
+        ],
+        "interventions": [
+          "Aglatimagene besadenovec (BIOLOGICAL)",
+          "Chemoradiation (RADIATION)",
+          "Stereotactic body radiation therapy (RADIATION)",
+          "Surgery (PROCEDURE)"
+        ],
+        "collaborators": [
+          "Mayo Clinic"
+        ],
+        "primary_completion_date": "2025-11-30",
+        "last_update_post_date": "2026-12-02"
+      },
+      "content_hash": "19058be067630b8af6c393aa28a336068f0d4965cdbfe6fadcbddac9a1efe940"
+    },
+    {
+      "source": "sec_edgar_8k",
+      "external_id": "0001104659-26-132606",
+      "entity_name": "Zenas BioPharma, Inc.",
+      "ticker": "ZBIO",
+      "signal_type": "sec_8k_clinical",
+      "therapeutic_areas": [
+        "Respiratory, COPD & Immunology"
+      ],
+      "timestamp": "2026-11-30T00:00:00Z",
+      "title": "[SEC 8-K | ZBIO] Zenas BioPharma, Inc. Form 8-K (EX-99.2) biotech clinical/regulatory filing",
+      "summary": "Zenas BioPharma, Inc. Form 8-K (EX-99.2) biotech clinical/regulatory filing",
+      "raw_text": "SEC Accession Number: 0001104659-26-132606\nRegistrant: Zenas BioPharma, Inc. (Ticker: ZBIO, CIK: 0001953926, SIC: 2834)\nForm: 8-K | Exhibit/Type: EX-99.2 | Items: 7.01, 9.01\nFiling Date: 2026-11-30\nDocument URL: https://www.sec.gov/Archives/edgar/data/1953926/000110465926132606/tm2630810d1_ex99-2.htm\nExtracted Text:\nEX-99.2 3 tm2630810d1_ex99-2.htm EXHIBIT 99.2 Exhibit 99.2 1 Zenas BioPharma Corporate Presentation November 2026 Enabling patients with autoimmune diseases to reimagine life 2 Disclaimer FORWARD - LOOKING STATEMENTS: This presentation contains \u201cforward - looking statements.\u201d In some cases, forward - looking statements can be identified by terms su ch as \u201cmay,\u201d \u201cwill,\u201d \u201cshould,\u201d \u201cexpect,\u201d \u201cplan,\u201d \u201canticipate,\u201d \u201ccould,\u201d \u201cintend,\u201d \u201ctarget,\u201d \u201cproject,\u201d \u201ccontemplate,\u201d \u201cbelieve,\u201d \u201cestimate,\u201d \u201cpredict,\u201d \u201cpot ent ial\u201d or \u201ccontinue\u201d or the negative of these terms or other similar expressions, although not all forward - looking statements contain these words. Forward - looking statements are neither historical facts nor assurances of future performance. Instead, they are based on our current beliefs, expectations, and assumptions. Forward - looking statements include, but are not limited to, stateme nts regarding our product candidates, including the timing, progress and results of preclinical studies and clinical trials, including the timing of reporting ZB021 Phase 1 data and, if su ccessful, the timing of initiation and reporting Phase 1 data in patients; subject to IND clearance, the timing of initiation of Phase 1 studies of ZB022 and ZB014 and reporting data in 2027; the anti cip ated timing or likelihood of regulatory submissions and approvals, including the timing of and potential approval of obexelimab in IgG4 - RD; potential for future development of obexelimab in SLE; the therapeutic potential of our product candidates; our expectations regarding the potential commercial opportunities, estimated market size of our product candidates, the estimated di sease prevalence and diagnosed patient population, including obexelimab in IgG4 - RD; the potential competition for our product candidates; the potential commercial attributes and o pportunities for our product candidates, including the potential for obexelimab to build a rheumatology franchise, the potential for obexelimab to be a front - line or preferred treatme nt option, the potential for obexelimab to be a differentiated treatment option, the potential for obexelimab to provide a safe and effective option for long - term maintenance treatment, and t he potential to pause obexelimab for vaccinations or management of illness; the potential for oral therapies to match the safety and efficacy of established biologics; our launch pl anning, including the size and timing for hiring of commercial field personnel; and our strategy and planned or anticipated future operations, financial performance, projected costs and ca pit al expenditures, and the Company\u2019s cash guidance, including the ability to fund operations into 2029. The forward - looking statements in this presentation are subject to a number of known and unknown risks, uncertainties and assump tions that could cause actual results to differ materially from those expressed or implied by the forward - looking statements, including, but not limited to: our limited operating history, incu rrence of substantial losses since our inception and anticipation of incurring substantial and increasing losses for the foreseeable future; the sufficiency of our existing cash to fund our oper ati ons, and our ability to borrow under our credit agreement; the risk that our indebtedness could adversely affect our financial condition or restrict our future operations; the uncertainty of cl ini cal development, including the initiation, timing, progress, results and cost of our clinical trials and our ability to enroll patients at the pace we project; our ability to obtain regulatory a ppr oval for our product candidates and, if approved, to commercialize them, including the effects of any label restrictions, coverage and reimbursement decisions and healthcare reform; risks rela ted to the manufacturing of our product candidates and the risk that our third - party manufacturers may encounter difficulties in production; risks related to the operations of our suppliers, m any of which are located outside of the United States, including our sole contract manufacturers for obexelimab, orelabrutinib and ZB021, all of which are located in China; our reliance on third pa rties to conduct our preclinical studies and clinical trials; our ability to obtain and maintain sufficient intellectual property protection for our product candidates; our ability to realize th e benefits of our current or future collaborations or licensing arrangements;",
+      "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926132606/tm2630810d1_ex99-2.htm",
+      "signal_score": 72.0,
+      "metadata": {
+        "accession_number": "0001104659-26-132606",
+        "cik": "0001953926",
+        "sics": [
+          "2834"
+        ],
+        "form": "8-K",
+        "file_type": "EX-99.2",
+        "items": [
+          "7.01",
+          "9.01"
+        ],
+        "file_date": "2026-11-30",
+        "filename": "tm2630810d1_ex99-2.htm"
+      },
+      "content_hash": "ba7f90cf9025b9d9bf1a8052cd17df9bb221f79e2d80e64c2a57974ef656d5e5"
+    },
+    {
+      "source": "clinical_trials",
+      "external_id": "NCT05566834",
+      "entity_name": "Minneamrita Therapeutics LLC",
+      "ticker": null,
+      "signal_type": "trial_completed",
+      "therapeutic_areas": [
+        "Oncology, IO & Cell Therapy"
+      ],
+      "timestamp": "2026-12-02T00:00:00Z",
+      "title": "[PHASE1 | COMPLETED] Minneamrita Therapeutics LLC: Minnelide\u2122 Capsules Alone and in Combination With Paclitaxel in Advanced Gastric Cancer",
+      "summary": "Minneamrita Therapeutics LLC (PHASE1) status: COMPLETED | indication: Gastric Cancer | primary completion: 2024-06-15",
+      "raw_text": "NCT ID: NCT05566834\nSponsor: Minneamrita Therapeutics LLC\nCollaborators: None\nPhase: PHASE1\nOverall Status: COMPLETED\nHas Posted Results: False\nEnrollment: 36\nPrimary Completion Date: 2024-06-15\nConditions: Gastric Cancer\nInterventions: Minnelide (DRUG)\nPrimary Outcomes: To determine any increase of treatment emergent adverse events when Minnelide capsules are given in combination with paclitaxel.\nBrief Summary: A Phase 1, Open-label, Dose-Escalation, Safety, Pharmacokinetic and Pharmacodynamic Study of Minnelide\u2122 Capsules given alone or in combination with paclitaxel in patients with Advanced Gastric Cancer.",
+      "url": "https://clinicaltrials.gov/study/NCT05566834",
+      "signal_score": 65.0,
+      "metadata": {
+        "nct_id": "NCT05566834",
+        "phases": [
+          "PHASE1"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": "",
+        "has_results": false,
+        "enrollment": 36,
+        "conditions": [
+          "Gastric Cancer"
+        ],
+        "interventions": [
+          "Minnelide (DRUG)"
+        ],
+        "collaborators": [],
+        "primary_completion_date": "2024-06-15",
+        "last_update_post_date": "2026-12-02"
+      },
+      "content_hash": "8a5de10d52133748fa13a31d0b6cab3e293593674c4ce0cd64c452ef089a1cf2"
+    },
+    {
+      "source": "openfda_drugsfda",
+      "external_id": "ANDA218405-1",
+      "entity_name": "MANKIND PHARMA",
+      "ticker": null,
+      "signal_type": "fda_approval",
+      "therapeutic_areas": [],
+      "timestamp": "2026-11-24T00:00:00Z",
+      "title": "[FDA Approval | ANDA218405] MANKIND PHARMA: SITAGLIPTIN AND METFORMIN HYDROCHLORIDE (ORIG - Regulatory Action)",
+      "summary": "FDA approved ANDA218405 (SITAGLIPTIN AND METFORMIN HYDROCHLORIDE) for MANKIND PHARMA; priority=STANDARD, date=20261124",
+      "raw_text": "Application Number: ANDA218405\nSponsor: MANKIND PHARMA\nBrand Name(s): SITAGLIPTIN AND METFORMIN HYDROCHLORIDE\nActive Ingredients: METFORMIN HYDROCHLORIDE, SITAGLIPTIN PHOSPHATE, SITAGLIPTIN, METFORMIN HYDROCHLORIDE\nLatest Approved Submission: ORIG-1 (Regulatory Action)\nReview Priority: STANDARD\nApproval Date: 20261124",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218405",
+      "signal_score": 54.0,
+      "metadata": {
+        "application_number": "ANDA218405",
+        "brand_names": [
+          "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE"
+        ],
+        "active_ingredients": [
+          "METFORMIN HYDROCHLORIDE",
+          "SITAGLIPTIN PHOSPHATE",
+          "SITAGLIPTIN, METFORMIN HYDROCHLORIDE"
+        ],
+        "submission_type": "ORIG",
+        "submission_class": "Regulatory Action",
+        "review_priority": "STANDARD",
+        "approval_date": "20261124"
+      },
+      "content_hash": "c2cbc898e081c2feafe8f4ac8ca3b4bbc8ef66df9c4c7bb566547551e742b367"
+    },
+    {
+      "source": "openfda_drugsfda",
+      "external_id": "ANDA214629-5",
+      "entity_name": "SCIEGEN PHARMS",
+      "ticker": null,
+      "signal_type": "fda_approval",
+      "therapeutic_areas": [],
+      "timestamp": "2026-11-20T00:00:00Z",
+      "title": "[FDA Approval | ANDA214629] SCIEGEN PHARMS: METFORMIN HYDROCHLORIDE (SUPPL - Labeling)",
+      "summary": "FDA approved ANDA214629 (METFORMIN HYDROCHLORIDE) for SCIEGEN PHARMS; priority=STANDARD, date=20261120",
+      "raw_text": "Application Number: ANDA214629\nSponsor: SCIEGEN PHARMS\nBrand Name(s): METFORMIN HYDROCHLORIDE\nActive Ingredients: METFORMIN HYDROCHLORIDE\nLatest Approved Submission: SUPPL-5 (Labeling)\nReview Priority: STANDARD\nApproval Date: 20261120",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214629",
+      "signal_score": 54.0,
+      "metadata": {
+        "application_number": "ANDA214629",
+        "brand_names": [
+          "METFORMIN HYDROCHLORIDE"
+        ],
+        "active_ingredients": [
+          "METFORMIN HYDROCHLORIDE"
+        ],
+        "submission_type": "SUPPL",
+        "submission_class": "Labeling",
+        "review_priority": "STANDARD",
+        "approval_date": "20261120"
+      },
+      "content_hash": "f569b9f0a99e78df76092f8b7c4c17c6de3d860b05a3a2ab536496358a616f2a"
+    },
+    {
+      "source": "openfda_drugsfda",
+      "external_id": "ANDA074625-36",
+      "entity_name": "AIPING PHARM INC",
+      "ticker": null,
+      "signal_type": "fda_approval",
+      "therapeutic_areas": [],
+      "timestamp": "2026-11-18T00:00:00Z",
+      "title": "[FDA Approval | ANDA074625] AIPING PHARM INC: OXYBUTYNIN CHLORIDE (SUPPL - Manufacturing (CMC))",
+      "summary": "FDA approved ANDA074625 (OXYBUTYNIN CHLORIDE) for AIPING PHARM INC; priority=UNKNOWN, date=20261118",
+      "raw_text": "Application Number: ANDA074625\nSponsor: AIPING PHARM INC\nBrand Name(s): OXYBUTYNIN CHLORIDE\nActive Ingredients: OXYBUTYNIN CHLORIDE\nLatest Approved Submission: SUPPL-36 (Manufacturing (CMC))\nReview Priority: UNKNOWN\nApproval Date: 20261118",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=074625",
+      "signal_score": 54.0,
+      "metadata": {
+        "application_number": "ANDA074625",
+        "brand_names": [
+          "OXYBUTYNIN CHLORIDE"
+        ],
+        "active_ingredients": [
+          "OXYBUTYNIN CHLORIDE"
+        ],
+        "submission_type": "SUPPL",
+        "submission_class": "Manufacturing (CMC)",
+        "review_priority": "UNKNOWN",
+        "approval_date": "20261118"
+      },
+      "content_hash": "cff3a461264b81caaa48268a817a2fcb15cf3048fa512db52ac802f6654f58d4"
+    },
+    {
+      "source": "openfda_drugsfda",
+      "external_id": "ANDA078239-36",
+      "entity_name": "ZYDUS PHARMS USA INC",
+      "ticker": null,
+      "signal_type": "fda_approval",
+      "therapeutic_areas": [],
+      "timestamp": "2026-11-12T00:00:00Z",
+      "title": "[FDA Approval | ANDA078239] ZYDUS PHARMS USA INC: DIVALPROEX SODIUM (SUPPL - Labeling)",
+      "summary": "FDA approved ANDA078239 (DIVALPROEX SODIUM) for ZYDUS PHARMS USA INC; priority=STANDARD, date=20261112",
+      "raw_text": "Application Number: ANDA078239\nSponsor: ZYDUS PHARMS USA INC\nBrand Name(s): DIVALPROEX SODIUM\nActive Ingredients: DIVALPROEX SODIUM\nLatest Approved Submission: SUPPL-36 (Labeling)\nReview Priority: STANDARD\nApproval Date: 20261112",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=078239",
+      "signal_score": 54.0,
+      "metadata": {
+        "application_number": "ANDA078239",
+        "brand_names": [
+          "DIVALPROEX SODIUM"
+        ],
+        "active_ingredients": [
+          "DIVALPROEX SODIUM"
+        ],
+        "submission_type": "SUPPL",
+        "submission_class": "Labeling",
+        "review_priority": "STANDARD",
+        "approval_date": "20261112"
+      },
+      "content_hash": "7974872ccb9c227f56a06af61584de0bf50b8bbea2ba0d9a547d342eed460d10"
+    },
+    {
+      "source": "openfda_enforcement",
+      "external_id": "99984",
+      "entity_name": "LEESAR, INC",
+      "ticker": null,
+      "signal_type": "fda_recall",
+      "therapeutic_areas": [
+        "Sterile Manufacturing & Generics Supply"
+      ],
+      "timestamp": "2026-11-25T00:00:00Z",
+      "title": "[FDA Not Yet Classified Recall] LEESAR, INC: Lack of Assurance of Steriliry: FDA inspection",
+      "summary": "Not Yet Classified recall (99984) by LEESAR, INC \u2014 Lack of Assurance of Steriliry: FDA inspection",
+      "raw_text": "Recall Number: 99984\nRecalling Firm: LEESAR, INC\nClassification: Not Yet Classified\nStatus: Ongoing\nReport Date: 20261125\nDistribution: Distributed in Florida\nProduct Description: Succinylcholine Chloride 120 mg/6mL, 20 mg/mL, 10 mL syringe, Rx Only, Injection for IV use, Leesar INC 2727 Winkler Ave Fort Meyers FL 33901, NDC 6898562991\nReason for Recall: Lack of Assurance of Steriliry: FDA inspection",
+      "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%2299984%22",
+      "signal_score": 50.0,
+      "metadata": {
+        "recall_number": "99984",
+        "event_id": "99984",
+        "classification": "Not Yet Classified",
+        "status": "Ongoing",
+        "report_date": "20261125",
+        "distribution_pattern": "Distributed in Florida",
+        "voluntary_mandated": "Voluntary: Firm initiated"
+      },
+      "content_hash": "1e526802439b44ff543013a16f9c787d7b1b1704324d61ab411a40af34eec60d"
+    },
+    {
+      "source": "federal_register_fda",
+      "external_id": "2026-24395",
+      "entity_name": "U.S. Food and Drug Administration (FDA)",
+      "ticker": null,
+      "signal_type": "fda_docket",
+      "therapeutic_areas": [
+        "Cardiovascular & Thrombosis"
+      ],
+      "timestamp": "2026-12-02T00:00:00Z",
+      "title": "[FDA Rule | 2026-24395] Medical Devices; Cardiovascular Devices; Classification of the Temporary Coil Embolization Assist Device for Peripheral Vascular Use",
+      "summary": "The Food and Drug Administration (FDA) is classifying the temporary coil embolization assist device for peripheral vascular use into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified langu",
+      "raw_text": "Federal Register Document Number: 2026-24395\nType: Rule\nPublication Date: 2026-12-02\nFDA Docket IDs: None\nTitle: Medical Devices; Cardiovascular Devices; Classification of the Temporary Coil Embolization Assist Device for Peripheral Vascular Use\nAbstract: The Food and Drug Administration (FDA) is classifying the temporary coil embolization assist device for peripheral vascular use into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the temporary coil embolization assist device for peripheral vascular use. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24395/medical-devices-cardiovascular-devices-classification-of-the-temporary-coil-embolization-assist",
+      "signal_score": 48.0,
+      "metadata": {
+        "document_number": "2026-24395",
+        "document_type": "Rule",
+        "docket_ids": [],
+        "publication_date": "2026-12-02",
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24395.pdf"
+      },
+      "content_hash": "46708f30affc9b2b9cdaea2020962ad36bf192d121e376cb084cdf4c236b6d12"
+    },
+    {
+      "source": "federal_register_fda",
+      "external_id": "2026-24394",
+      "entity_name": "U.S. Food and Drug Administration (FDA)",
+      "ticker": null,
+      "signal_type": "fda_docket",
+      "therapeutic_areas": [],
+      "timestamp": "2026-12-02T00:00:00Z",
+      "title": "[FDA Notice | 2026-24394] Katelyn May Grummel: Final Debarment Order",
+      "summary": "The Food and Drug Administration (FDA or the Agency) is issuing an order under the Federal Food, Drug, and Cosmetic Act (FD&C Act) debarring Katelyn May Grummel for a period of 5 years from importing or offering for import any drug into the United States. FDA bases this order on ",
+      "raw_text": "Federal Register Document Number: 2026-24394\nType: Notice\nPublication Date: 2026-12-02\nFDA Docket IDs: None\nTitle: Katelyn May Grummel: Final Debarment Order\nAbstract: The Food and Drug Administration (FDA or the Agency) is issuing an order under the Federal Food, Drug, and Cosmetic Act (FD&C Act) debarring Katelyn May Grummel for a period of 5 years from importing or offering for import any drug into the United States. FDA bases this order on a finding that Ms. Grummel engaged in a pattern of importing or offering for import misbranded drugs (i.e., in an amount, frequency, or dosage that is inconsistent with her personal or household use) that are not designated in an authorized electronic data interchange system as products regulated by the FDA. Ms. Grummel was given notice of the proposed debarment and was given an opportunity to request a hearing to show why she should not be debarred. As of September 29, 2026 (more than 30 days after receipt of the notice), Ms. Grummel had not responded. Ms. Grummel's failure to respond and request a hearing constitutes a waiver of her right to a hearing concerning this matter.",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24394/katelyn-may-grummel-final-debarment-order",
+      "signal_score": 48.0,
+      "metadata": {
+        "document_number": "2026-24394",
+        "document_type": "Notice",
+        "docket_ids": [],
+        "publication_date": "2026-12-02",
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24394.pdf"
+      },
+      "content_hash": "536e287142bc0f03cf86fc209ae39d17580a2206f21e5cfdde287baa04505bf1"
+    },
+    {
+      "source": "federal_register_fda",
+      "external_id": "2026-24393",
+      "entity_name": "U.S. Food and Drug Administration (FDA)",
+      "ticker": null,
+      "signal_type": "fda_docket",
+      "therapeutic_areas": [],
+      "timestamp": "2026-12-02T00:00:00Z",
+      "title": "[FDA Notice | 2026-24393] Medical Devices; Exemption From Premarket Notification: Sunlamp Products Using Light-Emitting Diode (LED) Ultraviolet Light Sources for Aesthetic Tanning",
+      "summary": "The Food and Drug Administration (FDA) is announcing that it has received a petition requesting partial exemption from the premarket notification requirements for certain sunlamp products. Specifically, the petition requests exemption from the premarket notification requirements ",
+      "raw_text": "Federal Register Document Number: 2026-24393\nType: Notice\nPublication Date: 2026-12-02\nFDA Docket IDs: None\nTitle: Medical Devices; Exemption From Premarket Notification: Sunlamp Products Using Light-Emitting Diode (LED) Ultraviolet Light Sources for Aesthetic Tanning\nAbstract: The Food and Drug Administration (FDA) is announcing that it has received a petition requesting partial exemption from the premarket notification requirements for certain sunlamp products. Specifically, the petition requests exemption from the premarket notification requirements for sunlamp products that, among other things, \"[e]mit[ ] radiation only from light-emitting diode (LED) sources\" and are \"intended solely for supervised aesthetic tanning of adults in a tanning facility.\" FDA is publishing this notice to obtain comments in accordance with procedures established by the Federal Food, Drug, and Cosmetic Act (FD&C Act).",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24393/medical-devices-exemption-from-premarket-notification-sunlamp-products-using-light-emitting-diode",
+      "signal_score": 48.0,
+      "metadata": {
+        "document_number": "2026-24393",
+        "document_type": "Notice",
+        "docket_ids": [],
+        "publication_date": "2026-12-02",
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24393.pdf"
+      },
+      "content_hash": "b1c7218e4570e0f90e007fe527ca2f40c69b6dedc0b310bf5c6ee35dc9c4b188"
+    },
+    {
+      "source": "federal_register_fda",
+      "external_id": "2026-24392",
+      "entity_name": "U.S. Food and Drug Administration (FDA)",
+      "ticker": null,
+      "signal_type": "fda_docket",
+      "therapeutic_areas": [],
+      "timestamp": "2026-12-02T00:00:00Z",
+      "title": "[FDA Notice | 2026-24392] Recommendations for Testing Blood Donations for Human T-Lymphotropic Viruses I and II; Draft Guidance for Industry; Availability",
+      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft document titled \"Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II.\" The draft guidance document provides FDA's revised recommendations for testing blood",
+      "raw_text": "Federal Register Document Number: 2026-24392\nType: Notice\nPublication Date: 2026-12-02\nFDA Docket IDs: None\nTitle: Recommendations for Testing Blood Donations for Human T-Lymphotropic Viruses I and II; Draft Guidance for Industry; Availability\nAbstract: The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft document titled \"Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II.\" The draft guidance document provides FDA's revised recommendations for testing blood and blood component donations for human T-lymphotropic virus, types I and II (collectively referred to as HTLV) to reduce the risk of transfusion-transmitted HTLV. Specifically, FDA has found that one-time testing of blood donors for HTLV, when subsequent donations are pre-storage leukocyte reduced or pathogen reduced using an FDA- cleared or -approved device in accordance with the manufacturer's instructions, is an acceptable alternative to testing each blood donation for HTLV. The draft guidance provides that blood establishments may use this alternative testing procedure to reduce the risk of transfusion-transmitted HTLV. The draft guidance, when finalized, is intended to supersede certain recommendations in the document titled \"Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)\" dated February 2020.",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24392/recommendations-for-testing-blood-donations-for-human-t-lymphotropic-viruses-i-and-ii-draft-guidance",
+      "signal_score": 48.0,
+      "metadata": {
+        "document_number": "2026-24392",
+        "document_type": "Notice",
+        "docket_ids": [],
+        "publication_date": "2026-12-02",
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24392.pdf"
+      },
+      "content_hash": "c4e35a443d679c24a0701f5d893a9af036e488d007ab70e75733676e9f729085"
+    },
+    {
+      "source": "federal_register_fda",
+      "external_id": "2026-24391",
+      "entity_name": "U.S. Food and Drug Administration (FDA)",
+      "ticker": null,
+      "signal_type": "fda_docket",
+      "therapeutic_areas": [],
+      "timestamp": "2026-12-02T00:00:00Z",
+      "title": "[FDA Rule | 2026-24391] Medical Devices; Radiology Devices; Classification of the Radiology Software for Opportunistic Evaluation of Low Bone Mineral Density",
+      "summary": "The Food and Drug Administration (FDA) is classifying the radiology software for opportunistic evaluation of low bone mineral density into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified",
+      "raw_text": "Federal Register Document Number: 2026-24391\nType: Rule\nPublication Date: 2026-12-02\nFDA Docket IDs: None\nTitle: Medical Devices; Radiology Devices; Classification of the Radiology Software for Opportunistic Evaluation of Low Bone Mineral Density\nAbstract: The Food and Drug Administration (FDA) is classifying the radiology software for opportunistic evaluation of low bone mineral density into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the radiology software for opportunistic evaluation of low bone mineral density. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24391/medical-devices-radiology-devices-classification-of-the-radiology-software-for-opportunistic",
+      "signal_score": 48.0,
+      "metadata": {
+        "document_number": "2026-24391",
+        "document_type": "Rule",
+        "docket_ids": [],
+        "publication_date": "2026-12-02",
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24391.pdf"
+      },
+      "content_hash": "cbae35ed97f09c258235ada09e6a573fe8a660318e972c2e38c5c5a74c6cf7ae"
+    },
+    {
+      "source": "federal_register_fda",
+      "external_id": "2026-24214",
+      "entity_name": "U.S. Food and Drug Administration (FDA)",
+      "ticker": null,
+      "signal_type": "fda_docket",
+      "therapeutic_areas": [],
+      "timestamp": "2026-11-30T00:00:00Z",
+      "title": "[FDA Rule | 2026-24214] Medical Devices; Radiology Devices; Classification of the Post-Ablation Tissue Response Prediction Software",
+      "summary": "The Food and Drug Administration (FDA) is classifying the post-ablation tissue response prediction software into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classificati",
+      "raw_text": "Federal Register Document Number: 2026-24214\nType: Rule\nPublication Date: 2026-11-30\nFDA Docket IDs: None\nTitle: Medical Devices; Radiology Devices; Classification of the Post-Ablation Tissue Response Prediction Software\nAbstract: The Food and Drug Administration (FDA) is classifying the post-ablation tissue response prediction software into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the post-ablation tissue response prediction software. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24214/medical-devices-radiology-devices-classification-of-the-post-ablation-tissue-response-prediction",
+      "signal_score": 48.0,
+      "metadata": {
+        "document_number": "2026-24214",
+        "document_type": "Rule",
+        "docket_ids": [],
+        "publication_date": "2026-11-30",
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24214.pdf"
+      },
+      "content_hash": "47d10d0619dea1e46b414ee5cc065c99a8937860bc80d5000fb837babb2bd400"
+    },
+    {
+      "source": "federal_register_fda",
+      "external_id": "2026-24213",
+      "entity_name": "U.S. Food and Drug Administration (FDA)",
+      "ticker": null,
+      "signal_type": "fda_docket",
+      "therapeutic_areas": [
+        "Gastroenterology & Specialty"
+      ],
+      "timestamp": "2026-11-30T00:00:00Z",
+      "title": "[FDA Rule | 2026-24213] Medical Devices; Gastroenterology-Urology Devices; Classification of the Gastrointestinal Capsule Endoscopy Analysis Software Device",
+      "summary": "The Food and Drug Administration (FDA) is classifying the gastrointestinal capsule endoscopy analysis software device into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for cl",
+      "raw_text": "Federal Register Document Number: 2026-24213\nType: Rule\nPublication Date: 2026-11-30\nFDA Docket IDs: None\nTitle: Medical Devices; Gastroenterology-Urology Devices; Classification of the Gastrointestinal Capsule Endoscopy Analysis Software Device\nAbstract: The Food and Drug Administration (FDA) is classifying the gastrointestinal capsule endoscopy analysis software device into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the gastrointestinal capsule endoscopy analysis software device. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24213/medical-devices-gastroenterology-urology-devices-classification-of-the-gastrointestinal-capsule",
+      "signal_score": 48.0,
+      "metadata": {
+        "document_number": "2026-24213",
+        "document_type": "Rule",
+        "docket_ids": [],
+        "publication_date": "2026-11-30",
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24213.pdf"
+      },
+      "content_hash": "1220f5cb0f4ce4b4f80a57551915e24cf37020ec6e5c32a1d28eee3920ef1b6f"
+    },
+    {
+      "source": "federal_register_fda",
+      "external_id": "2026-24171",
+      "entity_name": "U.S. Food and Drug Administration (FDA)",
+      "ticker": null,
+      "signal_type": "fda_docket",
+      "therapeutic_areas": [],
+      "timestamp": "2026-11-30T00:00:00Z",
+      "title": "[FDA Notice | 2026-24171] Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Third Party Disclosure and Recordkeeping Requirements for Reportable Food",
+      "summary": "The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
+      "raw_text": "Federal Register Document Number: 2026-24171\nType: Notice\nPublication Date: 2026-11-30\nFDA Docket IDs: None\nTitle: Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Third Party Disclosure and Recordkeeping Requirements for Reportable Food\nAbstract: The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24171/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
+      "signal_score": 48.0,
+      "metadata": {
+        "document_number": "2026-24171",
+        "document_type": "Notice",
+        "docket_ids": [],
+        "publication_date": "2026-11-30",
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24171.pdf"
+      },
+      "content_hash": "a316a3882ae1b4fdfdf448453ac40bb725b16f03e30d6a626adf897952ca42e9"
+    },
+    {
+      "source": "federal_register_fda",
+      "external_id": "2026-24170",
+      "entity_name": "U.S. Food and Drug Administration (FDA)",
+      "ticker": null,
+      "signal_type": "fda_docket",
+      "therapeutic_areas": [],
+      "timestamp": "2026-11-30T00:00:00Z",
+      "title": "[FDA Notice | 2026-24170] Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Medical Devices; Reports of Removals and Corrections",
+      "summary": "The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
+      "raw_text": "Federal Register Document Number: 2026-24170\nType: Notice\nPublication Date: 2026-11-30\nFDA Docket IDs: None\nTitle: Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Medical Devices; Reports of Removals and Corrections\nAbstract: The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24170/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
+      "signal_score": 48.0,
+      "metadata": {
+        "document_number": "2026-24170",
+        "document_type": "Notice",
+        "docket_ids": [],
+        "publication_date": "2026-11-30",
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24170.pdf"
+      },
+      "content_hash": "2ce9ae1e1f0dcfd7196dc36ae25d0f747ea5d3ca71721a609135263b3c2b4b30"
+    },
+    {
+      "source": "federal_register_fda",
+      "external_id": "2026-24169",
+      "entity_name": "U.S. Food and Drug Administration (FDA)",
+      "ticker": null,
+      "signal_type": "fda_docket",
+      "therapeutic_areas": [],
+      "timestamp": "2026-11-30T00:00:00Z",
+      "title": "[FDA Notice | 2026-24169] Agency Information Collection Activities; Proposed Collection; Current Good Manufacturing Practice and Related Regulations for Blood and Blood Components; Requirements for Donation Testing, Donor Notifications, and \u201cLookback\u201d",
+      "summary": "The Food and Drug Administration (FDA, Agency, or we) is announcing an opportunity for public comment on the proposed collection of certain information by the Agency. Under the Paperwork Reduction Act of 1995 (PRA), Federal Agencies are required to publish notice in the Federal R",
+      "raw_text": "Federal Register Document Number: 2026-24169\nType: Notice\nPublication Date: 2026-11-30\nFDA Docket IDs: None\nTitle: Agency Information Collection Activities; Proposed Collection; Current Good Manufacturing Practice and Related Regulations for Blood and Blood Components; Requirements for Donation Testing, Donor Notifications, and \u201cLookback\u201d\nAbstract: The Food and Drug Administration (FDA, Agency, or we) is announcing an opportunity for public comment on the proposed collection of certain information by the Agency. Under the Paperwork Reduction Act of 1995 (PRA), Federal Agencies are required to publish notice in the Federal Register concerning each proposed collection of information, including each proposed extension of an existing collection of information, and to allow 60 days for public comment in response to the notice. This notice solicits comments on information collection activities applicable to blood and blood components regulatory requirements.",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24169/agency-information-collection-activities-proposed-collection-current-good-manufacturing-practice-and",
+      "signal_score": 48.0,
+      "metadata": {
+        "document_number": "2026-24169",
+        "document_type": "Notice",
+        "docket_ids": [],
+        "publication_date": "2026-11-30",
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24169.pdf"
+      },
+      "content_hash": "7cd48352a69a39e2e32637a4a38ec28382874353b57016d232931617968181e1"
+    },
+    {
+      "source": "federal_register_fda",
+      "external_id": "2026-24168",
+      "entity_name": "U.S. Food and Drug Administration (FDA)",
+      "ticker": null,
+      "signal_type": "fda_docket",
+      "therapeutic_areas": [],
+      "timestamp": "2026-11-30T00:00:00Z",
+      "title": "[FDA Notice | 2026-24168] Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Food Canning Establishment Registration, Process Filing, and Recordkeeping for Acidified Foods and Thermally Processed Low-Acid Foods in Hermetically Sealed Containers",
+      "summary": "The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
+      "raw_text": "Federal Register Document Number: 2026-24168\nType: Notice\nPublication Date: 2026-11-30\nFDA Docket IDs: None\nTitle: Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Food Canning Establishment Registration, Process Filing, and Recordkeeping for Acidified Foods and Thermally Processed Low-Acid Foods in Hermetically Sealed Containers\nAbstract: The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24168/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
+      "signal_score": 48.0,
+      "metadata": {
+        "document_number": "2026-24168",
+        "document_type": "Notice",
+        "docket_ids": [],
+        "publication_date": "2026-11-30",
+        "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24168.pdf"
+      },
+      "content_hash": "2759292f907fe9dc7a6eb805698f54f79f16b35f4a0b2c01cc73883f28e9e71d"
+    }
+  ]
+}

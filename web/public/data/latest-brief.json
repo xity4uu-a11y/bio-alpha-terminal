@@ -1,0 +1,438 @@
+{
+  "brief_date": "2026-12-03",
+  "edition_number": 1,
+  "headline": "Bio-Alpha Brief [2026-12-03]: Silexion Therapeutics Corp (SLXN) [BULLISH] Leads 58 Verified Federal & IP Filings",
+  "executive_summary": "Bio-Alpha Terminal scanned 58 primary biotech/pharma filings across US federal and patent registries (clinical_trials: 12, federal_register_fda: 12, openfda_drugsfda: 5, openfda_enforcement: 5, sec_edgar_8k: 12, uspto_odp: 12). Highest-conviction catalysts today center on Silexion Therapeutics Corp [0001178913-26-005458], GlaxoSmithKline [NCT04133909], Teva Pharmaceuticals USA, Inc [D-0193-2027]. Cross-referencing therapeutic indications surfaced 8 peer valuation read-throughs backed by 100% deterministic primary-source citation verification.",
+  "market_pulse": {
+    "sec_edgar_8k": 12,
+    "clinical_trials": 12,
+    "federal_register_fda": 12,
+    "openfda_enforcement": 5,
+    "uspto_odp": 12,
+    "openfda_drugsfda": 5
+  },
+  "top_signals": [
+    {
+      "rank": 1,
+      "headline": "[SEC 8-K | SLXN] Silexion Therapeutics Expands Phase 2/3 Trial of SIL204 to Sheba Medical Center, Led by Renowned Pancreatic Cancer Expert Prof.",
+      "entity_name": "Silexion Therapeutics Corp",
+      "ticker": "SLXN",
+      "sentiment": "BULLISH",
+      "conviction": "HIGH",
+      "signal_type": "sec_8k_regulatory",
+      "core_signal": "Silexion Therapeutics Expands Phase 2/3 Trial of SIL204 to Sheba Medical Center, Led by Renowned Pancreatic Cancer Expert Prof.",
+      "market_implication": "Material SEC Form 8-K corporate disclosure (EX-99.1) filed by Silexion Therapeutics Corp. Sentiment screens as BULLISH based on primary exhibit language; monitor options implied volatility and peer read-throughs across Oncology, IO & Cell Therapy.",
+      "competitor_impacts": [
+        {
+          "source_entity": "Silexion Therapeutics Corp",
+          "source_external_id": "0001178913-26-005458",
+          "competitor_name": "Merck & Co.",
+          "ticker": "MRK",
+          "impact_direction": "BEARISH",
+          "mechanism_or_indication": "Oncology, IO & Cell Therapy",
+          "rationale": "Competitive headwind: regulatory or clinical momentum at Silexion Therapeutics Corp (0001178913-26-005458) intensifies share competition in Oncology, IO & Cell Therapy against Merck & Co. (Keytruda (PD-1) & ADC oncology franchise).",
+          "supporting_citations": [
+            {
+              "external_id": "0001178913-26-005458",
+              "source": "sec_edgar_8k",
+              "url": "https://www.sec.gov/Archives/edgar/data/2022416/000117891326005458/exhibit_99-1.htm",
+              "quote_excerpt": "Silexion Therapeutics Expands Phase 2/3 Trial of SIL204 to Sheba Medical Center, Led by Renowned Pancreatic Cancer Expert Prof.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "external_id": "0001178913-26-005458",
+          "source": "sec_edgar_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/2022416/000117891326005458/exhibit_99-1.htm",
+          "quote_excerpt": "Silexion Therapeutics Expands Phase 2/3 Trial of SIL204 to Sheba Medical Center, Led by Renowned Pancreatic Cancer Expert Prof.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "headline": "[PHASE3 | COMPLETED] GlaxoSmithKline: Mepolizumab as Add-on Treatment IN Participants With COPD Characterized by Frequent Exacerbations and Eosinophil Level",
+      "entity_name": "GlaxoSmithKline",
+      "ticker": "GSK",
+      "sentiment": "CATALYST_WATCH",
+      "conviction": "HIGH",
+      "signal_type": "trial_results_posted",
+      "core_signal": "GlaxoSmithKline (PHASE3) status: COMPLETED | indication: Pulmonary Disease, Chronic Obstructive | primary completion: 2024-08-08",
+      "market_implication": "Clinical data catalyst for GlaxoSmithKline: Quantitative results have now been posted to ClinicalTrials.gov (enrollment: 806). Analysts should benchmark efficacy and safety tables against standard-of-care peers in Respiratory, COPD & Immunology.",
+      "competitor_impacts": [
+        {
+          "source_entity": "GlaxoSmithKline",
+          "source_external_id": "NCT04133909",
+          "competitor_name": "Sanofi",
+          "ticker": "SNY",
+          "impact_direction": "CATALYST_WATCH",
+          "mechanism_or_indication": "Respiratory, COPD & Immunology",
+          "rationale": "Class read-through catalyst: upcoming/updated readout from GlaxoSmithKline (NCT04133909) in Respiratory, COPD & Immunology creates sympathetic valuation volatility for Sanofi (Dupixent COPD/asthma & immunology franchise).",
+          "supporting_citations": [
+            {
+              "external_id": "NCT04133909",
+              "source": "clinical_trials",
+              "url": "https://clinicaltrials.gov/study/NCT04133909",
+              "quote_excerpt": "GlaxoSmithKline (PHASE3) status: COMPLETED | indication: Pulmonary Disease, Chronic Obstructive | primary completion: 2024-08-08",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "external_id": "NCT04133909",
+          "source": "clinical_trials",
+          "url": "https://clinicaltrials.gov/study/NCT04133909",
+          "quote_excerpt": "GlaxoSmithKline (PHASE3) status: COMPLETED | indication: Pulmonary Disease, Chronic Obstructive | primary completion: 2024-08-08",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "headline": "[FDA Class II Recall] Teva Pharmaceuticals USA, Inc: Product Mix-up: 50mg Dasatinib tablets found in two bottles of Dasatinib 100mg tablets.",
+      "entity_name": "Teva Pharmaceuticals USA, Inc",
+      "ticker": "TEVA",
+      "sentiment": "BEARISH",
+      "conviction": "HIGH",
+      "signal_type": "fda_recall",
+      "core_signal": "Class II recall (D-0193-2027) by Teva Pharmaceuticals USA, Inc \u2014 Product Mix-up: 50mg Dasatinib tablets found in two bottles of Dasatinib 100mg tablets.",
+      "market_implication": "Quality/cGMP overhang (Class II): potential revenue disruption, remediation cost, and hospital supply substitution risk affecting Teva Pharmaceuticals USA, Inc.",
+      "competitor_impacts": [],
+      "citations": [
+        {
+          "external_id": "D-0193-2027",
+          "source": "openfda_enforcement",
+          "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0193-2027%22",
+          "quote_excerpt": "Class II recall (D-0193-2027) by Teva Pharmaceuticals USA, Inc \u2014 Product Mix-up: 50mg Dasatinib tablets found in two bottles of Dasatinib 100mg tablets.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "headline": "[USPTO/FDA Patent Extension | PTE-2026-21711] Correction of Notices-ANDEMBRY; ANZUPGO; ANKTIVA; BIZENGRI; BRINSUPRI; DAYVIGO: Regulatory Review Period Determination",
+      "entity_name": "Correction of Notices-ANDEMBRY; ANZUPGO; ANKTIVA; BIZENGRI; BRINSUPRI; DAYVIGO",
+      "ticker": "IBRX",
+      "sentiment": "BULLISH",
+      "conviction": "MEDIUM",
+      "signal_type": "patent_granted",
+      "core_signal": "FDA/USPTO Hatch-Waxman patent-term extension determination for Correction of Notices-ANDEMBRY; ANZUPGO; ANKTIVA; BIZENGRI; BRINSUPRI; DAYVIGO (2026-10-23).",
+      "market_implication": "IP moat expansion: US patent filing PTE-2026-21711 strengthens Correction of Notices-ANDEMBRY; ANZUPGO; ANKTIVA; BIZENGRI; BRINSUPRI; DAYVIGO's exclusivity perimeter in Oncology, IO & Cell Therapy and creates freedom-to-operate checkpoints for peers.",
+      "competitor_impacts": [],
+      "citations": [
+        {
+          "external_id": "PTE-2026-21711",
+          "source": "uspto_odp",
+          "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21711/determination-of-regulatory-review-period-for-purposes-of-patent-extension-correction-of",
+          "quote_excerpt": "FDA/USPTO Hatch-Waxman patent-term extension determination for Correction of Notices-ANDEMBRY; ANZUPGO; ANKTIVA; BIZENGRI; BRINSUPRI; DAYVIGO (2026-10-23).",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "headline": "[FDA Notice | 2026-24166] Global Blood Therapeutics; Withdrawal of Approval of New Drug Application for OXBRYTA (Voxelotor) Tablets, 300 Milligrams and 500 Milligrams and OXBRYTA (Voxelotor) Tablet, for Suspension, 300 Milligrams",
+      "entity_name": "Global Blood Therapeutics",
+      "ticker": "PFE",
+      "sentiment": "BEARISH",
+      "conviction": "HIGH",
+      "signal_type": "fda_docket",
+      "core_signal": "The Food and Drug Administration (FDA or Agency) is withdrawing approval of new drug applications (NDA) for OXBRYTA (voxelotor) tablet, 300 milligrams (mg) and 500 mg and OXBRYTA (voxelotor) tablet, for suspension, 300 mg, held by Global Blood Therapeutics, Inc., a wholly owned s",
+      "market_implication": "Formal FDA approval withdrawal / adverse docket action (2026-24166) affecting Global Blood Therapeutics: removes commercial exclusivity/revenues and opens immediate market share for rival therapies in Rare Genetic, Sickle Cell & Gene Editing.",
+      "competitor_impacts": [],
+      "citations": [
+        {
+          "external_id": "2026-24166",
+          "source": "federal_register_fda",
+          "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24166/global-blood-therapeutics-withdrawal-of-approval-of-new-drug-application-for-oxbryta-voxelotor",
+          "quote_excerpt": "The Food and Drug Administration (FDA or Agency) is withdrawing approval of new drug applications (NDA) for OXBRYTA (voxelotor) tablet, 300 milligrams (mg) and 500 mg and OXBRYTA (voxelotor) tablet, for suspension, 300 mg, held by Global Bl",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "competitor_arbitrage_radar": [
+    {
+      "source_entity": "Silexion Therapeutics Corp",
+      "source_external_id": "0001178913-26-005458",
+      "competitor_name": "Merck & Co.",
+      "ticker": "MRK",
+      "impact_direction": "BEARISH",
+      "mechanism_or_indication": "Oncology, IO & Cell Therapy",
+      "rationale": "Competitive headwind: regulatory or clinical momentum at Silexion Therapeutics Corp (0001178913-26-005458) intensifies share competition in Oncology, IO & Cell Therapy against Merck & Co. (Keytruda (PD-1) & ADC oncology franchise).",
+      "supporting_citations": [
+        {
+          "external_id": "0001178913-26-005458",
+          "source": "sec_edgar_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/2022416/000117891326005458/exhibit_99-1.htm",
+          "quote_excerpt": "Silexion Therapeutics Expands Phase 2/3 Trial of SIL204 to Sheba Medical Center, Led by Renowned Pancreatic Cancer Expert Prof.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "source_entity": "Vaxcyte, Inc.",
+      "source_external_id": "0001193125-26-482980",
+      "competitor_name": "Pfizer Inc.",
+      "ticker": "PFE",
+      "impact_direction": "CATALYST_WATCH",
+      "mechanism_or_indication": "Infectious Disease & Vaccines",
+      "rationale": "Class read-through catalyst: upcoming/updated readout from Vaxcyte, Inc. (0001193125-26-482980) in Infectious Disease & Vaccines creates sympathetic valuation volatility for Pfizer Inc. (Prevnar pneumococcal vaccine & anti-infectives).",
+      "supporting_citations": [
+        {
+          "external_id": "0001193125-26-482980",
+          "source": "sec_edgar_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1649094/000119312526482980/d171432dex992.htm",
+          "quote_excerpt": "Vaxcyte, Inc. Form 8-K (EX-99.2) biotech clinical/regulatory filing",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "source_entity": "Rapport Therapeutics, Inc.",
+      "source_external_id": "0001193125-26-482919",
+      "competitor_name": "Johnson & Johnson",
+      "ticker": "JNJ",
+      "impact_direction": "CATALYST_WATCH",
+      "mechanism_or_indication": "CNS, Psychiatry & Epilepsy",
+      "rationale": "Class read-through catalyst: upcoming/updated readout from Rapport Therapeutics, Inc. (0001193125-26-482919) in CNS, Psychiatry & Epilepsy creates sympathetic valuation volatility for Johnson & Johnson (Spravato treatment-resistant depression franchise).",
+      "supporting_citations": [
+        {
+          "external_id": "0001193125-26-482919",
+          "source": "sec_edgar_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/2012593/000119312526482919/d16445dex992.htm",
+          "quote_excerpt": "Rapport Therapeutics, Inc. Form 8-K (EX-99.2) biotech clinical/regulatory filing",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "source_entity": "Phathom Pharmaceuticals, Inc.",
+      "source_external_id": "0001193125-26-480842",
+      "competitor_name": "Takeda Pharmaceutical",
+      "ticker": "TAK",
+      "impact_direction": "BEARISH",
+      "mechanism_or_indication": "Gastroenterology & Specialty",
+      "rationale": "Competitive headwind: regulatory or clinical momentum at Phathom Pharmaceuticals, Inc. (0001193125-26-480842) intensifies share competition in Gastroenterology & Specialty against Takeda Pharmaceutical (GI franchise (Entyvio / acid-related disorders)).",
+      "supporting_citations": [
+        {
+          "external_id": "0001193125-26-480842",
+          "source": "sec_edgar_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526480842/d195830d8k.htm",
+          "quote_excerpt": "Patients treated with VOQUEZNA in the trial experienced statistically significant histologic and clinical symptom improvements across multiple measures.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "source_entity": "COMPASS Pathways plc",
+      "source_external_id": "0001816590-26-000085",
+      "competitor_name": "Johnson & Johnson",
+      "ticker": "JNJ",
+      "impact_direction": "BEARISH",
+      "mechanism_or_indication": "CNS, Psychiatry & Epilepsy",
+      "rationale": "Competitive headwind: regulatory or clinical momentum at COMPASS Pathways plc (0001816590-26-000085) intensifies share competition in CNS, Psychiatry & Epilepsy against Johnson & Johnson (Spravato treatment-resistant depression franchise).",
+      "supporting_citations": [
+        {
+          "external_id": "0001816590-26-000085",
+          "source": "sec_edgar_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000085/exhibit991pressreleasedate.htm",
+          "quote_excerpt": "commercial launch of COMP360 psilocybin for treatment-resistant depression (TRD) in the first half of 2027, subject to FDA approval.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "source_entity": "Moleculin Biotech, Inc.",
+      "source_external_id": "0001437749-26-038453",
+      "competitor_name": "Merck & Co.",
+      "ticker": "MRK",
+      "impact_direction": "CATALYST_WATCH",
+      "mechanism_or_indication": "Oncology, IO & Cell Therapy",
+      "rationale": "Class read-through catalyst: upcoming/updated readout from Moleculin Biotech, Inc. (0001437749-26-038453) in Oncology, IO & Cell Therapy creates sympathetic valuation volatility for Merck & Co. (Keytruda (PD-1) & ADC oncology franchise).",
+      "supporting_citations": [
+        {
+          "external_id": "0001437749-26-038453",
+          "source": "sec_edgar_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926038453/ex_1051576.htm",
+          "quote_excerpt": "is a Phase 3 clinical stage pharmaceutical company advancing a pipeline of therapeutic candidates addressing hard-to-treat tumors and viruses.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "source_entity": "GlaxoSmithKline",
+      "source_external_id": "NCT04133909",
+      "competitor_name": "Sanofi",
+      "ticker": "SNY",
+      "impact_direction": "CATALYST_WATCH",
+      "mechanism_or_indication": "Respiratory, COPD & Immunology",
+      "rationale": "Class read-through catalyst: upcoming/updated readout from GlaxoSmithKline (NCT04133909) in Respiratory, COPD & Immunology creates sympathetic valuation volatility for Sanofi (Dupixent COPD/asthma & immunology franchise).",
+      "supporting_citations": [
+        {
+          "external_id": "NCT04133909",
+          "source": "clinical_trials",
+          "url": "https://clinicaltrials.gov/study/NCT04133909",
+          "quote_excerpt": "GlaxoSmithKline (PHASE3) status: COMPLETED | indication: Pulmonary Disease, Chronic Obstructive | primary completion: 2024-08-08",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "source_entity": "Regeneron Pharmaceuticals",
+      "source_external_id": "NCT04429503",
+      "competitor_name": "Eli Lilly and Company",
+      "ticker": "LLY",
+      "impact_direction": "CATALYST_WATCH",
+      "mechanism_or_indication": "Obesity, GLP-1 & Metabolic",
+      "rationale": "Class read-through catalyst: upcoming/updated readout from Regeneron Pharmaceuticals (NCT04429503) in Obesity, GLP-1 & Metabolic creates sympathetic valuation volatility for Eli Lilly and Company (Zepbound/Mounjaro & orforglipron GLP-1/GIP).",
+      "supporting_citations": [
+        {
+          "external_id": "NCT04429503",
+          "source": "clinical_trials",
+          "url": "https://clinicaltrials.gov/study/NCT04429503",
+          "quote_excerpt": "Regeneron Pharmaceuticals (PHASE2/PHASE3) status: COMPLETED | indication: Diabetic Macular Edema, Type 1 Diabetes Mellitus, Type 2 Diabetes Mellitus | primary completion: 2022-05-30",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "deep_dives": [
+    {
+      "title": "Silexion Therapeutics Corp (SLXN) \u2014 0001178913-26-005458",
+      "entity_name": "Silexion Therapeutics Corp",
+      "ticker": "SLXN",
+      "category": "SEC 8-K Filing",
+      "technical_breakdown": "SEC Accession Number: 0001178913-26-005458 | Registrant: Silexion Therapeutics Corp (Ticker: SLXN, CIK: 0002022416, SIC: 2836) | Form: 8-K | Exhibit/Type: EX-99.1 | Items: 7.01, 9.01 | Filing Date: 2026-12-02 | Document URL: https://www.sec.gov/Archives/edgar/data/2022416/000117891326005458/exhibit_99-1.htm | Extracted Text: | EX-99.1 2 exhibit_99-1.htm EXHIBIT 99.1 Exhibit 99.1 Silexion Therapeutics Expands Phase 2/3 Trial of SIL204 to Sheba Medical Center, Led by Renowned Pancreatic Cancer Expert Prof. Talia Golan Ranked among the world\u2019s top 10 hospitals by Newsweek, Sheba becomes the trial\u2019s second Israeli site Prof. Golan, lead author of the Phase 3 POLO trial that supported the FDA approval of the first PARP inhibitor for pancreatic cancer, leads the trial at Sheba Grand Cayman, Cayman Islands and Ramat Gan, Israel, December 2, 2026 -- Silexion Therapeutics Corp. (NASDAQ: SLXN) (\u201cSilexion\u201d or the \u201cCompany\u201d), a clinical-stage biote",
+      "arbitrage_thesis": "Directional bias screens BULLISH (materiality score 98/100) anchored on primary filing 0001178913-26-005458. Cross-company read-through flags Merck & Co. (MRK) as BEARISH in Oncology, IO & Cell Therapy.",
+      "risk_factors": [
+        "Primary registry updates may precede full peer-reviewed efficacy tables or complete FDA review packages.",
+        "Patent publications (A1) reflect pending claims subject to USPTO office-action narrowing prior to grant."
+      ],
+      "citations": [
+        {
+          "external_id": "0001178913-26-005458",
+          "source": "sec_edgar_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/2022416/000117891326005458/exhibit_99-1.htm",
+          "quote_excerpt": "Silexion Therapeutics Expands Phase 2/3 Trial of SIL204 to Sheba Medical Center, Led by Renowned Pancreatic Cancer Expert Prof.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "title": "GlaxoSmithKline (GSK) \u2014 NCT04133909",
+      "entity_name": "GlaxoSmithKline",
+      "ticker": "GSK",
+      "category": "Clinical Catalyst",
+      "technical_breakdown": "NCT ID: NCT04133909 | Sponsor: GlaxoSmithKline | Collaborators: PPD Development, LP | Phase: PHASE3 | Overall Status: COMPLETED | Has Posted Results: True | Enrollment: 806 | Primary Completion Date: 2024-08-08",
+      "arbitrage_thesis": "Directional bias screens CATALYST_WATCH (materiality score 96/100) anchored on primary filing NCT04133909. Cross-company read-through flags Sanofi (SNY) as CATALYST_WATCH in Respiratory, COPD & Immunology.",
+      "risk_factors": [
+        "Primary registry updates may precede full peer-reviewed efficacy tables or complete FDA review packages.",
+        "Patent publications (A1) reflect pending claims subject to USPTO office-action narrowing prior to grant."
+      ],
+      "citations": [
+        {
+          "external_id": "NCT04133909",
+          "source": "clinical_trials",
+          "url": "https://clinicaltrials.gov/study/NCT04133909",
+          "quote_excerpt": "GlaxoSmithKline (PHASE3) status: COMPLETED | indication: Pulmonary Disease, Chronic Obstructive | primary completion: 2024-08-08",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "title": "Teva Pharmaceuticals USA, Inc (TEVA) \u2014 D-0193-2027",
+      "entity_name": "Teva Pharmaceuticals USA, Inc",
+      "ticker": "TEVA",
+      "category": "FDA Regulatory Action",
+      "technical_breakdown": "Recall Number: D-0193-2027 | Recalling Firm: Teva Pharmaceuticals USA, Inc | Classification: Class II | Status: Ongoing | Report Date: 20261125 | Distribution: Nationwide in the USA. | Product Description: Dasatinib Tablets, 100 mg, 30 Tablets per bottle, Rx only, Manufactured For: Teva Pharmaceuticals, Parsippany, NJ 07054.  NDC: 0480-5104-56 | Reason for Recall: Product Mix-up: 50mg Dasatinib tablets found in two bottles of Dasatinib 100mg tablets.",
+      "arbitrage_thesis": "Directional bias screens BEARISH (materiality score 90/100) anchored on primary filing D-0193-2027. Monitor direct therapeutic-class peers for sympathetic repricing.",
+      "risk_factors": [
+        "Primary registry updates may precede full peer-reviewed efficacy tables or complete FDA review packages.",
+        "Patent publications (A1) reflect pending claims subject to USPTO office-action narrowing prior to grant."
+      ],
+      "citations": [
+        {
+          "external_id": "D-0193-2027",
+          "source": "openfda_enforcement",
+          "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0193-2027%22",
+          "quote_excerpt": "Class II recall (D-0193-2027) by Teva Pharmaceuticals USA, Inc \u2014 Product Mix-up: 50mg Dasatinib tablets found in two bottles of Dasatinib 100mg tablets.",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "catalyst_and_patent_watchlist": [
+    {
+      "entity_name": "Silexion Therapeutics Corp",
+      "ticker": "SLXN",
+      "event_type": "SEC 8-K Filing",
+      "identifier": "0001178913-26-005458",
+      "date_or_window": "2026-12-02",
+      "detail": "Silexion Therapeutics Expands Phase 2/3 Trial of SIL204 to Sheba Medical Center, Led by Renowned Pancreatic Cancer Expert Prof.",
+      "url": "https://www.sec.gov/Archives/edgar/data/2022416/000117891326005458/exhibit_99-1.htm"
+    },
+    {
+      "entity_name": "Vaxcyte, Inc.",
+      "ticker": "PCVX",
+      "event_type": "SEC 8-K Filing",
+      "identifier": "0001193125-26-482980",
+      "date_or_window": "2026-12-01",
+      "detail": "Vaxcyte, Inc. Form 8-K (EX-99.2) biotech clinical/regulatory filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1649094/000119312526482980/d171432dex992.htm"
+    },
+    {
+      "entity_name": "Rapport Therapeutics, Inc.",
+      "ticker": "RAPP",
+      "event_type": "SEC 8-K Filing",
+      "identifier": "0001193125-26-482919",
+      "date_or_window": "2026-12-01",
+      "detail": "Rapport Therapeutics, Inc. Form 8-K (EX-99.2) biotech clinical/regulatory filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012593/000119312526482919/d16445dex992.htm"
+    },
+    {
+      "entity_name": "Phathom Pharmaceuticals, Inc.",
+      "ticker": "PHAT",
+      "event_type": "SEC 8-K Filing",
+      "identifier": "0001193125-26-480842",
+      "date_or_window": "2026-11-30",
+      "detail": "Patients treated with VOQUEZNA in the trial experienced statistically significant histologic and clinical symptom improvements across multiple measures.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526480842/d195830d8k.htm"
+    },
+    {
+      "entity_name": "COMPASS Pathways plc",
+      "ticker": "CMPS",
+      "event_type": "SEC 8-K Filing",
+      "identifier": "0001816590-26-000085",
+      "date_or_window": "2026-11-30",
+      "detail": "commercial launch of COMP360 psilocybin for treatment-resistant depression (TRD) in the first half of 2027, subject to FDA approval.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000085/exhibit991pressreleasedate.htm"
+    },
+    {
+      "entity_name": "Moleculin Biotech, Inc.",
+      "ticker": "MBRX",
+      "event_type": "SEC 8-K Filing",
+      "identifier": "0001437749-26-038453",
+      "date_or_window": "2026-11-30",
+      "detail": "is a Phase 3 clinical stage pharmaceutical company advancing a pipeline of therapeutic candidates addressing hard-to-treat tumors and viruses.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926038453/ex_1051576.htm"
+    }
+  ],
+  "citation_audit": {
+    "passed": true,
+    "total_citations_checked": 24,
+    "verified_citations": 24,
+    "rejected_citations": [],
+    "hallucinated_ids_detected": [],
+    "coverage_ratio": 1.0
+  },
+  "llm_provider": "offline",
+  "llm_model": "bio-alpha-deterministic-v1",
+  "signals_analyzed": 58,
+  "generated_at": "2026-12-03T04:09:01.857335Z"
+}
