@@ -67,6 +67,20 @@ class Settings(BaseSettings):
     data_dir: Path = Path("./data")
     log_level: str = "INFO"
 
+    # API Security (protect POST /runs/daily & POST /subscribers in production)
+    admin_api_key: str = Field(
+        default="",
+        description="API key required in X-API-Key header for mutating FastAPI endpoints.",
+    )
+    cors_allowed_origins: str = Field(
+        default="http://localhost:3000,https://xity4uu-a11y.github.io",
+        description="Comma-separated CORS allowlist for the FastAPI server.",
+    )
+
+    @property
+    def cors_origin_list(self) -> list[str]:
+        return [o.strip() for o in self.cors_allowed_origins.split(",") if o.strip()]
+
     @property
     def is_postgres(self) -> bool:
         return self.database_url.startswith("postgresql")

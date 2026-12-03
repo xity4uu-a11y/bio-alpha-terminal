@@ -121,10 +121,12 @@ class AsyncLLMClient:
         temperature: float,
         max_tokens: int,
     ) -> dict[str, Any]:
-        url = (
-            f"https://generativelanguage.googleapis.com/v1beta/models/"
-            f"{self.model}:generateContent?key={self.settings.gemini_api_key}"
-        )
+        # Pass API key strictly via HTTP header (never query string) so it never leaks into HTTP logs or proxies
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{self.model}:generateContent"
+        headers = {
+            "x-goog-api-key": self.settings.gemini_api_key,
+            "Content-Type": "application/json",
+        }
         payload = {
             "systemInstruction": {"parts": [{"text": system_prompt}]},
             "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
@@ -134,7 +136,7 @@ class AsyncLLMClient:
                 "responseMimeType": "application/json",
             },
         }
-        resp = await client.post(url, json=payload)
+        resp = await client.post(url, headers=headers, json=payload)
         resp.raise_for_status()
         parts = resp.json()["candidates"][0]["content"]["parts"]
         text = "\n".join(p.get("text", "") for p in parts if "text" in p)

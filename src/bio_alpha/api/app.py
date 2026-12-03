@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hmac
 import logging
 import re
 from contextlib import asynccontextmanager
@@ -11,7 +12,8 @@ from zoneinfo import ZoneInfo
 
 from apscheduler.schedulers.asyncio import AsyncIOScheduler
 from apscheduler.triggers.cron import CronTrigger
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import Depends, FastAPI, Header, HTTPException, Query, Request, Response
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import HTMLResponse
 from pydantic import BaseModel, field_validator
 
@@ -22,6 +24,9 @@ from bio_alpha.ingestion.pipeline import IngestionOrchestrator
 from bio_alpha.reasoning.engine import AlphaReasoningEngine
 
 logger = logging.getLogger(__name__)
+# Prevent httpx/httpcore from logging query-string API keys (e.g., OpenFDA api_key) at INFO level
+logging.getLogger("httpx").setLevel(logging.WARNING)
+logging.getLogger("httpcore").setLevel(logging.WARNING)
 EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
 
 
@@ -162,6 +167,34 @@ def create_app(
         lifespan=lifespan,
     )
 
+    app.add_middleware(
+        CORSMiddleware,
+        allow_origins=cfg.cors_origin_list,
+        allow_credentials=False,
+        allow_methods=["GET", "POST"],
+        allow_headers=["Content-Type", "X-API-Key"],
+    )
+
+    @app.middleware("http")
+    async def add_security_headers(request: Request, call_next) -> Response:
+        response = await call_next(request)
+        response.headers.setdefault("X-Content-Type-Options", "nosniff")
+        response.headers.setdefault("X-Frame-Options", "DENY")
+        response.headers.setdefault("Referrer-Policy", "no-referrer")
+        response.headers.setdefault("Permissions-Policy", "camera=(), microphone=(), geolocation=()")
+        return response
+
+    def require_admin_api_key(x_api_key: str | None = Header(default=None, alias="X-API-Key")) -> None:
+        """Fail-closed admin authentication for mutating endpoints (triggering runs or adding subscribers)."""
+        expected = cfg.admin_api_key.strip()
+        if not expected:
+            raise HTTPException(
+                status_code=503,
+                detail="ADMIN_API_KEY is not configured; mutating endpoints are disabled by default for security.",
+            )
+        if not x_api_key or not hmac.compare_digest(x_api_key, expected):
+            raise HTTPException(status_code=401, detail="Invalid or missing X-API-Key header.")
+
     @app.get("/health")
     async def health() -> dict[str, Any]:
         next_run = None
@@ -214,9 +247,14 @@ def create_app(
         row = await repo.get_latest_brief()
         if not row or not row.html_body:
             raise HTTPException(status_code=404, detail="No rendered HTML brief available yet.")
-        return HTMLResponse(content=row.html_body)
+        return HTMLResponse(
+            content=row.html_body,
+            headers={
+                "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; img-src https:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+            },
+        )
 
-    @app.post("/runs/daily")
+    @app.post("/runs/daily", dependencies=[Depends(require_admin_api_key)])
     async def trigger_daily_run(req: DailyRunRequest | None = None) -> dict[str, Any]:
         params = req or DailyRunRequest()
         return await run_daily_swarm(
@@ -227,7 +265,7 @@ def create_app(
             dispatch_email=params.dispatch_email,
         )
 
-    @app.post("/subscribers")
+    @app.post("/subscribers", dependencies=[Depends(require_admin_api_key)])
     async def add_subscriber(payload: SubscriberCreate) -> dict[str, Any]:
         sub = await repo.upsert_subscriber(
             email=str(payload.email),

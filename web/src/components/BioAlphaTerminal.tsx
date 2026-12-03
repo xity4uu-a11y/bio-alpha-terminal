@@ -65,6 +65,18 @@ const SOURCE_META: Record<string, { label: string; color: string }> = {
   },
 };
 
+function safeHttpUrl(rawUrl: string): string {
+  try {
+    const parsed = new URL(rawUrl);
+    if (parsed.protocol === "https:" || parsed.protocol === "http:") {
+      return parsed.toString();
+    }
+  } catch {
+    // Reject malformed or dangerous schemes (e.g. javascript:, data:)
+  }
+  return "#";
+}
+
 function sentimentStyles(sentiment: MarketSentiment): string {
   switch (sentiment) {
     case "BULLISH":
@@ -288,7 +300,7 @@ export default function BioAlphaTerminal() {
             <a
               href="https://github.com/xity4uu-a11y/bio-alpha-terminal"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 rounded-md border border-slate-700 bg-slate-900 px-3 py-1.5 font-mono text-xs font-medium text-slate-200 transition hover:border-slate-500 hover:text-white"
             >
               <Github className="h-3.5 w-3.5" />
@@ -491,9 +503,9 @@ export default function BioAlphaTerminal() {
                         {sig.citations.map((c) => (
                           <a
                             key={c.external_id}
-                            href={c.url}
+                            href={safeHttpUrl(c.url)}
                             target="_blank"
-                            rel="noreferrer"
+                            rel="noopener noreferrer"
                             className="inline-flex items-center gap-1 rounded border border-sky-500/35 bg-sky-500/10 px-2.5 py-1 font-mono text-xs font-semibold text-sky-300 transition hover:bg-sky-500/20 hover:text-white"
                           >
                             <CheckCircle2 className="h-3 w-3 text-emerald-400" />
@@ -574,9 +586,9 @@ export default function BioAlphaTerminal() {
                       {dive.citations.map((c) => (
                         <a
                           key={c.external_id}
-                          href={c.url}
+                          href={safeHttpUrl(c.url)}
                           target="_blank"
-                          rel="noreferrer"
+                          rel="noopener noreferrer"
                           className="inline-flex items-center gap-1 font-mono text-xs font-semibold text-sky-400 hover:text-sky-200"
                         >
                           [{c.external_id}] <ExternalLink className="h-3 w-3" />
@@ -635,9 +647,9 @@ export default function BioAlphaTerminal() {
                         <div className="font-semibold text-white">{imp.source_entity}</div>
                         {imp.supporting_citations[0] && (
                           <a
-                            href={imp.supporting_citations[0].url}
+                            href={safeHttpUrl(imp.supporting_citations[0].url)}
                             target="_blank"
-                            rel="noreferrer"
+                            rel="noopener noreferrer"
                             className="mt-1 inline-flex items-center gap-1 font-mono text-xs text-sky-400 hover:underline"
                           >
                             {imp.supporting_citations[0].external_id}
@@ -781,9 +793,9 @@ export default function BioAlphaTerminal() {
                       <FileSearch className="h-3.5 w-3.5" /> Inspect Raw Filing
                     </button>
                     <a
-                      href={sig.url}
+                      href={safeHttpUrl(sig.url)}
                       target="_blank"
-                      rel="noreferrer"
+                      rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 font-mono text-xs text-sky-400 hover:underline"
                     >
                       {sig.external_id} <ExternalLink className="h-3 w-3" />
@@ -844,9 +856,9 @@ export default function BioAlphaTerminal() {
                       Inspect Determination
                     </button>
                     <a
-                      href={sig.url}
+                      href={safeHttpUrl(sig.url)}
                       target="_blank"
-                      rel="noreferrer"
+                      rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 font-mono text-xs text-sky-400 hover:underline"
                     >
                       Primary Record <ExternalLink className="h-3 w-3" />
@@ -933,9 +945,9 @@ export default function BioAlphaTerminal() {
                       </td>
                       <td className="px-4 py-3 whitespace-nowrap font-mono">
                         <a
-                          href={sig.url}
+                          href={safeHttpUrl(sig.url)}
                           target="_blank"
-                          rel="noreferrer"
+                          rel="noopener noreferrer"
                           className="inline-flex items-center gap-1 text-sky-400 hover:underline"
                         >
                           {sig.external_id} <ExternalLink className="h-3 w-3" />
@@ -1022,6 +1034,8 @@ export default function BioAlphaTerminal() {
                 <iframe
                   title="Bio-Alpha 6 AM Email Preview"
                   srcDoc={newsletterHtml}
+                  sandbox="allow-popups allow-popups-to-escape-sandbox"
+                  referrerPolicy="no-referrer"
                   className="h-[820px] w-full border-0 bg-white"
                 />
               </div>
@@ -1065,9 +1079,9 @@ export default function BioAlphaTerminal() {
                   SHA-256: <span className="text-slate-200">{selectedSignal.content_hash.slice(0, 24)}…</span>
                 </div>
                 <a
-                  href={selectedSignal.url}
+                  href={safeHttpUrl(selectedSignal.url)}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 rounded bg-sky-500/15 px-3 py-1 font-mono font-semibold text-sky-300 hover:bg-sky-500/25"
                 >
                   Open Official Primary Source <ExternalLink className="h-3.5 w-3.5" />

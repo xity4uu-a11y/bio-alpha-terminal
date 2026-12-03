@@ -6,8 +6,17 @@ import hashlib
 from datetime import UTC, date, datetime
 from enum import Enum
 from typing import Any, Literal
+from urllib.parse import urlparse
 
 from pydantic import BaseModel, Field, field_validator, model_validator
+
+
+def _validate_http_url(value: Any) -> str:
+    url = str(value).strip()
+    parsed = urlparse(url)
+    if parsed.scheme not in {"http", "https"} or not parsed.netloc:
+        raise ValueError(f"Only valid http(s) URLs are allowed, rejected: {url!r}")
+    return url
 
 
 class SignalSource(str, Enum):
@@ -76,10 +85,15 @@ class IntelligenceSignal(BaseModel):
             return value.astimezone(UTC)
         raise ValueError(f"Unsupported timestamp: {value!r}")
 
-    @field_validator("entity_name", "title", "external_id", "url", mode="before")
+    @field_validator("entity_name", "title", "external_id", mode="before")
     @classmethod
     def strip_strings(cls, value: Any) -> str:
         return str(value).strip()
+
+    @field_validator("url", mode="before")
+    @classmethod
+    def validate_url_scheme(cls, value: Any) -> str:
+        return _validate_http_url(value)
 
     @model_validator(mode="after")
     def populate_content_hash(self) -> IntelligenceSignal:
@@ -104,6 +118,11 @@ class CitationRef(BaseModel):
     url: str
     quote_excerpt: str = ""
     verified: bool = False
+
+    @field_validator("url", mode="before")
+    @classmethod
+    def validate_url_scheme(cls, value: Any) -> str:
+        return _validate_http_url(value)
 
 
 class CompetitorImpact(BaseModel):
@@ -158,6 +177,11 @@ class WatchlistItem(BaseModel):
     date_or_window: str
     detail: str
     url: str
+
+    @field_validator("url", mode="before")
+    @classmethod
+    def validate_url_scheme(cls, value: Any) -> str:
+        return _validate_http_url(value)
 
 
 class CitationAuditReport(BaseModel):

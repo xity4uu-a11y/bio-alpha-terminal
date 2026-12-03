@@ -8,7 +8,8 @@ services:
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-bioalpha}
       POSTGRES_DB: ${POSTGRES_DB:-bioalpha}
     ports:
-      - "5432:5432"
+      # Bound strictly to localhost so Postgres is never exposed on public network interfaces
+      - "127.0.0.1:5432:5432"
     volumes:
       - bio_alpha_pgdata:/var/lib/postgresql/data
       - ./sql/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro

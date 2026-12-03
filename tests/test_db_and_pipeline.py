@@ -72,6 +72,7 @@ async def test_db_reasoning_render_pdf_and_fastapi(tmp_path: Path) -> None:
         database_url=f"sqlite+aiosqlite:///{db_path.as_posix()}",
         llm_provider="offline",
         email_provider="dry_run",
+        admin_api_key="test-admin-secret-key",
         output_dir=tmp_path / "out",
         data_dir=tmp_path / "data",
     )
@@ -135,6 +136,7 @@ async def test_db_reasoning_render_pdf_and_fastapi(tmp_path: Path) -> None:
 
             r_sub = await client.post(
                 "/subscribers",
+                headers={"X-API-Key": "test-admin-secret-key"},
                 json={"email": "pm@biotechfund.com", "firm": "Alpha Biotech LP", "tier": "institutional"},
             )
             assert r_sub.status_code == 200
